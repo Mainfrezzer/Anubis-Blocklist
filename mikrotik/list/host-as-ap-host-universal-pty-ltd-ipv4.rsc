@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Host Universal
-# Entries: 87
+# Entries: 86
 #
 /ip firewall address-list
 add list="anti-host-as-ap-host-universal-pty-ltd" address="103.108.229.0/24" comment="Generated blocklist for Host Universal"
@@ -31,7 +31,6 @@ add list="anti-host-as-ap-host-universal-pty-ltd" address="103.25.59.0/24" comme
 add list="anti-host-as-ap-host-universal-pty-ltd" address="103.252.109.0/24" comment="Generated blocklist for Host Universal"
 add list="anti-host-as-ap-host-universal-pty-ltd" address="103.26.236.0/24" comment="Generated blocklist for Host Universal"
 add list="anti-host-as-ap-host-universal-pty-ltd" address="103.26.237.0/24" comment="Generated blocklist for Host Universal"
-add list="anti-host-as-ap-host-universal-pty-ltd" address="103.54.153.0/24" comment="Generated blocklist for Host Universal"
 add list="anti-host-as-ap-host-universal-pty-ltd" address="103.68.109.0/24" comment="Generated blocklist for Host Universal"
 add list="anti-host-as-ap-host-universal-pty-ltd" address="103.72.62.0/24" comment="Generated blocklist for Host Universal"
 add list="anti-host-as-ap-host-universal-pty-ltd" address="103.72.63.0/24" comment="Generated blocklist for Host Universal"

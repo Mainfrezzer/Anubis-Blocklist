@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Gigabit Hosting
-# Entries: 269
+# Entries: 264
 #
 /ip firewall address-list
 add list="anti-gigabit-my-gigabit-hosting-sdn-bhd" address="102.211.234.0/24" comment="Generated blocklist for Gigabit Hosting"
@@ -54,8 +54,6 @@ add list="anti-gigabit-my-gigabit-hosting-sdn-bhd" address="103.229.64.0/24" com
 add list="anti-gigabit-my-gigabit-hosting-sdn-bhd" address="103.229.65.0/24" comment="Generated blocklist for Gigabit Hosting"
 add list="anti-gigabit-my-gigabit-hosting-sdn-bhd" address="103.229.66.0/24" comment="Generated blocklist for Gigabit Hosting"
 add list="anti-gigabit-my-gigabit-hosting-sdn-bhd" address="103.229.67.0/24" comment="Generated blocklist for Gigabit Hosting"
-add list="anti-gigabit-my-gigabit-hosting-sdn-bhd" address="103.23.46.0/24" comment="Generated blocklist for Gigabit Hosting"
-add list="anti-gigabit-my-gigabit-hosting-sdn-bhd" address="103.23.47.0/24" comment="Generated blocklist for Gigabit Hosting"
 add list="anti-gigabit-my-gigabit-hosting-sdn-bhd" address="103.230.144.0/24" comment="Generated blocklist for Gigabit Hosting"
 add list="anti-gigabit-my-gigabit-hosting-sdn-bhd" address="103.230.145.0/24" comment="Generated blocklist for Gigabit Hosting"
 add list="anti-gigabit-my-gigabit-hosting-sdn-bhd" address="103.230.147.0/24" comment="Generated blocklist for Gigabit Hosting"
@@ -146,7 +144,6 @@ add list="anti-gigabit-my-gigabit-hosting-sdn-bhd" address="123.253.33.0/24" com
 add list="anti-gigabit-my-gigabit-hosting-sdn-bhd" address="123.253.34.0/24" comment="Generated blocklist for Gigabit Hosting"
 add list="anti-gigabit-my-gigabit-hosting-sdn-bhd" address="123.253.35.0/24" comment="Generated blocklist for Gigabit Hosting"
 add list="anti-gigabit-my-gigabit-hosting-sdn-bhd" address="139.5.177.0/24" comment="Generated blocklist for Gigabit Hosting"
-add list="anti-gigabit-my-gigabit-hosting-sdn-bhd" address="14.192.67.0/24" comment="Generated blocklist for Gigabit Hosting"
 add list="anti-gigabit-my-gigabit-hosting-sdn-bhd" address="14.192.68.0/24" comment="Generated blocklist for Gigabit Hosting"
 add list="anti-gigabit-my-gigabit-hosting-sdn-bhd" address="14.192.69.0/24" comment="Generated blocklist for Gigabit Hosting"
 add list="anti-gigabit-my-gigabit-hosting-sdn-bhd" address="141.11.17.0/24" comment="Generated blocklist for Gigabit Hosting"
@@ -206,8 +203,6 @@ add list="anti-gigabit-my-gigabit-hosting-sdn-bhd" address="223.25.244.0/24" com
 add list="anti-gigabit-my-gigabit-hosting-sdn-bhd" address="223.25.245.0/24" comment="Generated blocklist for Gigabit Hosting"
 add list="anti-gigabit-my-gigabit-hosting-sdn-bhd" address="223.25.246.0/24" comment="Generated blocklist for Gigabit Hosting"
 add list="anti-gigabit-my-gigabit-hosting-sdn-bhd" address="223.25.247.0/24" comment="Generated blocklist for Gigabit Hosting"
-add list="anti-gigabit-my-gigabit-hosting-sdn-bhd" address="43.239.178.0/24" comment="Generated blocklist for Gigabit Hosting"
-add list="anti-gigabit-my-gigabit-hosting-sdn-bhd" address="43.246.174.0/24" comment="Generated blocklist for Gigabit Hosting"
 add list="anti-gigabit-my-gigabit-hosting-sdn-bhd" address="45.116.160.0/24" comment="Generated blocklist for Gigabit Hosting"
 add list="anti-gigabit-my-gigabit-hosting-sdn-bhd" address="45.116.161.0/24" comment="Generated blocklist for Gigabit Hosting"
 add list="anti-gigabit-my-gigabit-hosting-sdn-bhd" address="45.116.162.0/24" comment="Generated blocklist for Gigabit Hosting"

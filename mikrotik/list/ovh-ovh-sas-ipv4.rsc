@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for ovh
-# Entries: 771
+# Entries: 772
 #
 /ip firewall address-list
 add list="anti-ovh-ovh-sas" address="103.166.228.0/24" comment="Generated blocklist for ovh"
@@ -773,4 +773,5 @@ add list="anti-ovh-ovh-sas" address="94.23.0.0/16" comment="Generated blocklist 
 add list="anti-ovh-ovh-sas" address="94.249.154.0/24" comment="Generated blocklist for ovh"
 add list="anti-ovh-ovh-sas" address="95.135.166.0/24" comment="Generated blocklist for ovh"
 add list="anti-ovh-ovh-sas" address="95.135.167.0/24" comment="Generated blocklist for ovh"
+add list="anti-ovh-ovh-sas" address="95.214.38.0/24" comment="Generated blocklist for ovh"
 add list="anti-ovh-ovh-sas" address="96.62.105.0/24" comment="Generated blocklist for ovh"

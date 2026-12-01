@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for GorillaServers
-# Entries: 92
+# Entries: 93
 #
 /ip firewall address-list
 add list="anti-gorillaservers-gorillaservers-inc" address="104.156.140.0/24" comment="Generated blocklist for GorillaServers"
@@ -76,6 +76,7 @@ add list="anti-gorillaservers-gorillaservers-inc" address="198.100.96.0/19" comm
 add list="anti-gorillaservers-gorillaservers-inc" address="198.136.24.0/21" comment="Generated blocklist for GorillaServers"
 add list="anti-gorillaservers-gorillaservers-inc" address="199.73.120.0/22" comment="Generated blocklist for GorillaServers"
 add list="anti-gorillaservers-gorillaservers-inc" address="206.162.244.0/24" comment="Generated blocklist for GorillaServers"
+add list="anti-gorillaservers-gorillaservers-inc" address="208.81.13.0/24" comment="Generated blocklist for GorillaServers"
 add list="anti-gorillaservers-gorillaservers-inc" address="23.129.188.0/24" comment="Generated blocklist for GorillaServers"
 add list="anti-gorillaservers-gorillaservers-inc" address="23.178.24.0/24" comment="Generated blocklist for GorillaServers"
 add list="anti-gorillaservers-gorillaservers-inc" address="23.239.100.0/24" comment="Generated blocklist for GorillaServers"

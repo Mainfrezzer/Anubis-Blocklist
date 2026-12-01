@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for amazon
-# Entries: 6836
+# Entries: 6840
 #
 /ipv6 firewall address-list
 add list="anti-amazon-02-amazon-com-inc" address="2001:43ff:d000::/48" comment="Generated blocklist for amazon"
@@ -6572,6 +6572,8 @@ add list="anti-amazon-02-amazon-com-inc" address="2a06:5901:8000::/40" comment="
 add list="anti-amazon-02-amazon-com-inc" address="2a06:5901:8100::/40" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="2a06:5901:8200::/40" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="2a06:5901:8300::/40" comment="Generated blocklist for amazon"
+add list="anti-amazon-02-amazon-com-inc" address="2a06:7ac0:f02::/48" comment="Generated blocklist for amazon"
+add list="anti-amazon-02-amazon-com-inc" address="2a06:7ac0:f03::/48" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="2a06:9801:2b0::/48" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="2a06:9801:ffb::/48" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="2a06:e881:9600::/48" comment="Generated blocklist for amazon"
@@ -6698,6 +6700,7 @@ add list="anti-amazon-02-amazon-com-inc" address="2a10:a700:101::/48" comment="G
 add list="anti-amazon-02-amazon-com-inc" address="2a10:a700:102::/48" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="2a10:ba00:10::/48" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="2a10:ba00:11::/48" comment="Generated blocklist for amazon"
+add list="anti-amazon-02-amazon-com-inc" address="2a10:ba00:12::/48" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="2a10:ba00:1::/48" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="2a10:ba00:2::/48" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="2a10:ba00:3::/48" comment="Generated blocklist for amazon"
@@ -6710,6 +6713,7 @@ add list="anti-amazon-02-amazon-com-inc" address="2a10:ba00:9::/48" comment="Gen
 add list="anti-amazon-02-amazon-com-inc" address="2a10:ba00:bee5::/48" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="2a10:fa80:17::/48" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="2a10:fa80:19::/48" comment="Generated blocklist for amazon"
+add list="anti-amazon-02-amazon-com-inc" address="2a10:fa80:1e::/48" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="2a10:fa80:3::/48" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="2a10:fa80:f::/48" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="2a11:5ec0::/48" comment="Generated blocklist for amazon"

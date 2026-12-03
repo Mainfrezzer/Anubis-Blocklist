@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for HGC Global Communications Limited (announce for iOVZ for example)
-# Entries: 77
+# Entries: 78
 #
 /ipv6 firewall address-list
 add list="anti-hutchison-as-ap-hgc-global-communications-limited" address="2001:df3:3d00::/48" comment="Generated blocklist for HGC Global Communications Limited (announce for iOVZ for example)"
@@ -19,6 +19,7 @@ add list="anti-hutchison-as-ap-hgc-global-communications-limited" address="2403:
 add list="anti-hutchison-as-ap-hgc-global-communications-limited" address="2403:5000:300::/48" comment="Generated blocklist for HGC Global Communications Limited (announce for iOVZ for example)"
 add list="anti-hutchison-as-ap-hgc-global-communications-limited" address="2403:5000:301::/48" comment="Generated blocklist for HGC Global Communications Limited (announce for iOVZ for example)"
 add list="anti-hutchison-as-ap-hgc-global-communications-limited" address="2403:5000::/32" comment="Generated blocklist for HGC Global Communications Limited (announce for iOVZ for example)"
+add list="anti-hutchison-as-ap-hgc-global-communications-limited" address="2602:f259::/48" comment="Generated blocklist for HGC Global Communications Limited (announce for iOVZ for example)"
 add list="anti-hutchison-as-ap-hgc-global-communications-limited" address="2602:f264::/48" comment="Generated blocklist for HGC Global Communications Limited (announce for iOVZ for example)"
 add list="anti-hutchison-as-ap-hgc-global-communications-limited" address="2602:f265::/48" comment="Generated blocklist for HGC Global Communications Limited (announce for iOVZ for example)"
 add list="anti-hutchison-as-ap-hgc-global-communications-limited" address="2602:f296::/48" comment="Generated blocklist for HGC Global Communications Limited (announce for iOVZ for example)"

@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Performive LLC
-# Entries: 224
+# Entries: 217
 #
 /ip firewall address-list
 add list="anti-performive-performive-llc" address="103.208.220.0/23" comment="Generated blocklist for Performive LLC"
@@ -48,7 +48,6 @@ add list="anti-performive-performive-llc" address="107.181.162.0/24" comment="Ge
 add list="anti-performive-performive-llc" address="107.181.163.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="107.181.164.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="107.181.165.0/24" comment="Generated blocklist for Performive LLC"
-add list="anti-performive-performive-llc" address="107.181.166.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="107.181.167.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="107.181.168.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="107.181.169.0/24" comment="Generated blocklist for Performive LLC"
@@ -75,7 +74,6 @@ add list="anti-performive-performive-llc" address="142.54.234.0/24" comment="Gen
 add list="anti-performive-performive-llc" address="142.54.238.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="162.216.44.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="162.216.45.0/24" comment="Generated blocklist for Performive LLC"
-add list="anti-performive-performive-llc" address="162.216.46.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="162.220.49.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="162.220.50.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="162.253.68.0/22" comment="Generated blocklist for Performive LLC"
@@ -146,7 +144,6 @@ add list="anti-performive-performive-llc" address="192.40.58.0/24" comment="Gene
 add list="anti-performive-performive-llc" address="198.147.20.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="198.147.21.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="198.147.23.0/24" comment="Generated blocklist for Performive LLC"
-add list="anti-performive-performive-llc" address="198.8.81.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="198.8.83.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="198.8.84.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="198.8.85.0/24" comment="Generated blocklist for Performive LLC"
@@ -161,7 +158,6 @@ add list="anti-performive-performive-llc" address="199.116.112.0/24" comment="Ge
 add list="anti-performive-performive-llc" address="199.116.114.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="199.116.115.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="199.116.117.0/24" comment="Generated blocklist for Performive LLC"
-add list="anti-performive-performive-llc" address="199.116.118.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="199.116.119.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="199.187.209.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="199.187.210.0/24" comment="Generated blocklist for Performive LLC"
@@ -200,10 +196,7 @@ add list="anti-performive-performive-llc" address="216.201.90.0/24" comment="Gen
 add list="anti-performive-performive-llc" address="66.115.128.0/18" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="66.115.142.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="66.115.145.0/24" comment="Generated blocklist for Performive LLC"
-add list="anti-performive-performive-llc" address="66.115.157.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="66.115.161.0/24" comment="Generated blocklist for Performive LLC"
-add list="anti-performive-performive-llc" address="66.115.165.0/24" comment="Generated blocklist for Performive LLC"
-add list="anti-performive-performive-llc" address="66.115.176.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="66.115.177.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="66.115.191.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="66.71.240.0/20" comment="Generated blocklist for Performive LLC"

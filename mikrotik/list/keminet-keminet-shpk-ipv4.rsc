@@ -1,9 +1,8 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Keminet
-# Entries: 26
+# Entries: 25
 #
 /ip firewall address-list
-add list="anti-keminet-keminet-shpk" address="103.124.167.0/24" comment="Generated blocklist for Keminet"
 add list="anti-keminet-keminet-shpk" address="144.48.54.0/24" comment="Generated blocklist for Keminet"
 add list="anti-keminet-keminet-shpk" address="144.48.55.0/24" comment="Generated blocklist for Keminet"
 add list="anti-keminet-keminet-shpk" address="173.245.217.0/24" comment="Generated blocklist for Keminet"

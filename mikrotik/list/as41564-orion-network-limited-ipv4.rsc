@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Orion Network
-# Entries: 594
+# Entries: 598
 #
 /ip firewall address-list
 add list="anti-as41564-orion-network-limited" address="104.160.10.0/24" comment="Generated blocklist for Orion Network"
@@ -145,6 +145,10 @@ add list="anti-as41564-orion-network-limited" address="165.231.66.0/24" comment=
 add list="anti-as41564-orion-network-limited" address="165.231.67.0/24" comment="Generated blocklist for Orion Network"
 add list="anti-as41564-orion-network-limited" address="165.231.70.0/24" comment="Generated blocklist for Orion Network"
 add list="anti-as41564-orion-network-limited" address="165.231.72.0/24" comment="Generated blocklist for Orion Network"
+add list="anti-as41564-orion-network-limited" address="165.231.73.0/24" comment="Generated blocklist for Orion Network"
+add list="anti-as41564-orion-network-limited" address="165.231.74.0/24" comment="Generated blocklist for Orion Network"
+add list="anti-as41564-orion-network-limited" address="165.231.75.0/24" comment="Generated blocklist for Orion Network"
+add list="anti-as41564-orion-network-limited" address="165.231.76.0/24" comment="Generated blocklist for Orion Network"
 add list="anti-as41564-orion-network-limited" address="165.231.85.0/24" comment="Generated blocklist for Orion Network"
 add list="anti-as41564-orion-network-limited" address="165.231.87.0/24" comment="Generated blocklist for Orion Network"
 add list="anti-as41564-orion-network-limited" address="165.231.88.0/24" comment="Generated blocklist for Orion Network"

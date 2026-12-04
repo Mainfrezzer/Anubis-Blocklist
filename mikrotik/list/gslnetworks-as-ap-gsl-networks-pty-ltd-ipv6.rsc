@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for GSL Networks
-# Entries: 1065
+# Entries: 1067
 #
 /ipv6 firewall address-list
 add list="anti-gslnetworks-as-ap-gsl-networks-pty-ltd" address="2401:3bc0:1000::/46" comment="Generated blocklist for GSL Networks"
@@ -14,6 +14,8 @@ add list="anti-gslnetworks-as-ap-gsl-networks-pty-ltd" address="2401:3bc0:100f::
 add list="anti-gslnetworks-as-ap-gsl-networks-pty-ltd" address="2401:3bc0:1010::/48" comment="Generated blocklist for GSL Networks"
 add list="anti-gslnetworks-as-ap-gsl-networks-pty-ltd" address="2401:3bc0:1011::/48" comment="Generated blocklist for GSL Networks"
 add list="anti-gslnetworks-as-ap-gsl-networks-pty-ltd" address="2401:3bc0:1013::/48" comment="Generated blocklist for GSL Networks"
+add list="anti-gslnetworks-as-ap-gsl-networks-pty-ltd" address="2401:3bc0:1014::/48" comment="Generated blocklist for GSL Networks"
+add list="anti-gslnetworks-as-ap-gsl-networks-pty-ltd" address="2401:3bc0:1015::/48" comment="Generated blocklist for GSL Networks"
 add list="anti-gslnetworks-as-ap-gsl-networks-pty-ltd" address="2401:3bc0:1016::/48" comment="Generated blocklist for GSL Networks"
 add list="anti-gslnetworks-as-ap-gsl-networks-pty-ltd" address="2401:3bc0:1018::/48" comment="Generated blocklist for GSL Networks"
 add list="anti-gslnetworks-as-ap-gsl-networks-pty-ltd" address="2401:3bc0:1019::/48" comment="Generated blocklist for GSL Networks"

@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for google
-# Entries: 3578
+# Entries: 3570
 #
 /ip firewall address-list
 add list="anti-google-cloud-platform-google-llc" address="1.179.112.0/20" comment="Generated blocklist for google"
@@ -390,9 +390,6 @@ add list="anti-google-cloud-platform-google-llc" address="137.75.122.0/24" comme
 add list="anti-google-cloud-platform-google-llc" address="138.21.37.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="138.21.47.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="138.252.52.0/24" comment="Generated blocklist for google"
-add list="anti-google-cloud-platform-google-llc" address="139.71.156.0/24" comment="Generated blocklist for google"
-add list="anti-google-cloud-platform-google-llc" address="139.71.157.0/24" comment="Generated blocklist for google"
-add list="anti-google-cloud-platform-google-llc" address="139.71.158.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="140.209.255.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="140.232.82.0/23" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="140.235.248.0/24" comment="Generated blocklist for google"
@@ -401,7 +398,6 @@ add list="anti-google-cloud-platform-google-llc" address="141.202.254.0/24" comm
 add list="anti-google-cloud-platform-google-llc" address="142.147.12.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="144.125.110.0/23" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="144.125.172.0/22" comment="Generated blocklist for google"
-add list="anti-google-cloud-platform-google-llc" address="144.125.220.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="144.125.222.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="144.125.223.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="144.125.230.0/24" comment="Generated blocklist for google"
@@ -480,14 +476,12 @@ add list="anti-google-cloud-platform-google-llc" address="153.61.208.0/24" comme
 add list="anti-google-cloud-platform-google-llc" address="153.61.224.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="153.72.128.0/19" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="153.72.160.0/19" comment="Generated blocklist for google"
-add list="anti-google-cloud-platform-google-llc" address="153.72.224.0/22" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="153.72.229.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="153.72.234.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="153.72.235.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="153.72.236.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="153.72.237.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="153.72.238.0/24" comment="Generated blocklist for google"
-add list="anti-google-cloud-platform-google-llc" address="153.72.68.0/22" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="154.65.66.0/23" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="155.161.38.0/23" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="155.184.0.0/19" comment="Generated blocklist for google"
@@ -508,8 +502,6 @@ add list="anti-google-cloud-platform-google-llc" address="158.71.139.0/24" comme
 add list="anti-google-cloud-platform-google-llc" address="158.71.140.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="159.137.32.0/20" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="159.234.0.0/18" comment="Generated blocklist for google"
-add list="anti-google-cloud-platform-google-llc" address="159.234.128.0/18" comment="Generated blocklist for google"
-add list="anti-google-cloud-platform-google-llc" address="159.234.64.0/22" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="159.234.68.0/23" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="159.253.180.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="159.253.181.0/24" comment="Generated blocklist for google"
@@ -793,6 +785,7 @@ add list="anti-google-cloud-platform-google-llc" address="193.108.15.0/24" comme
 add list="anti-google-cloud-platform-google-llc" address="193.135.42.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="193.177.222.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="193.194.134.0/24" comment="Generated blocklist for google"
+add list="anti-google-cloud-platform-google-llc" address="193.235.78.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="193.3.183.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="193.39.108.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="193.39.109.0/24" comment="Generated blocklist for google"
@@ -3461,7 +3454,6 @@ add list="anti-google-cloud-platform-google-llc" address="74.120.14.0/24" commen
 add list="anti-google-cloud-platform-google-llc" address="74.221.130.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="74.51.254.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="75.125.0.0/18" comment="Generated blocklist for google"
-add list="anti-google-cloud-platform-google-llc" address="75.125.192.0/19" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="75.125.224.0/23" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="75.125.226.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="75.125.236.0/24" comment="Generated blocklist for google"

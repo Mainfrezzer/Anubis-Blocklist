@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for google
-# Entries: 347
+# Entries: 345
 #
 /ipv6 firewall address-list
 add list="anti-google-cloud-platform-google-llc" address="2001:671:fc00::/40" comment="Generated blocklist for google"
@@ -295,7 +295,6 @@ add list="anti-google-cloud-platform-google-llc" address="2606:f4c0:9000::/38" c
 add list="anti-google-cloud-platform-google-llc" address="2606:f4c0:9400::/38" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="2606:f4c0:d080::/48" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="2606:f4c0:d081::/48" comment="Generated blocklist for google"
-add list="anti-google-cloud-platform-google-llc" address="2606:f4c0:d090::/48" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="2606:f4c0:d092::/48" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="2606:f4c0:d093::/48" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="2606:f4c0:d094::/48" comment="Generated blocklist for google"
@@ -344,7 +343,6 @@ add list="anti-google-cloud-platform-google-llc" address="2a0a:7a80:400::/48" co
 add list="anti-google-cloud-platform-google-llc" address="2a0a:7a80::/48" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="2a0b:4e07:cb9::/48" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="2a0d:5980:100::/48" comment="Generated blocklist for google"
-add list="anti-google-cloud-platform-google-llc" address="2a0e:f600:55::/48" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="2a14:2a00::/40" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="2a14:4b41:1320::/48" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="2a14:67c2:577::/48" comment="Generated blocklist for google"

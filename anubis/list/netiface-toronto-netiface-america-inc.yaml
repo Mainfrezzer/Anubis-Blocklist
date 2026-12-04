@@ -4,7 +4,6 @@
     difficulty: 64
     algorithm: fast
   remote_addresses:
-  - 185.242.3.0/24
   - 217.60.76.0/24
   - 23.132.164.0/24
   - 2a14:c380:1300::/40

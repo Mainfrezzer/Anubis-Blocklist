@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for ovh
-# Entries: 768
+# Entries: 772
 #
 /ip firewall address-list
 add list="anti-ovh-ovh-sas" address="103.166.228.0/24" comment="Generated blocklist for ovh"
@@ -203,6 +203,7 @@ add list="anti-ovh-ovh-sas" address="151.80.0.0/16" comment="Generated blocklist
 add list="anti-ovh-ovh-sas" address="152.228.128.0/17" comment="Generated blocklist for ovh"
 add list="anti-ovh-ovh-sas" address="153.52.115.0/24" comment="Generated blocklist for ovh"
 add list="anti-ovh-ovh-sas" address="153.52.116.0/24" comment="Generated blocklist for ovh"
+add list="anti-ovh-ovh-sas" address="153.76.180.0/24" comment="Generated blocklist for ovh"
 add list="anti-ovh-ovh-sas" address="155.117.11.0/24" comment="Generated blocklist for ovh"
 add list="anti-ovh-ovh-sas" address="155.117.127.0/24" comment="Generated blocklist for ovh"
 add list="anti-ovh-ovh-sas" address="155.117.13.0/24" comment="Generated blocklist for ovh"
@@ -244,6 +245,7 @@ add list="anti-ovh-ovh-sas" address="163.5.132.0/24" comment="Generated blocklis
 add list="anti-ovh-ovh-sas" address="163.5.149.0/24" comment="Generated blocklist for ovh"
 add list="anti-ovh-ovh-sas" address="163.5.62.0/24" comment="Generated blocklist for ovh"
 add list="anti-ovh-ovh-sas" address="164.132.0.0/16" comment="Generated blocklist for ovh"
+add list="anti-ovh-ovh-sas" address="164.138.2.0/24" comment="Generated blocklist for ovh"
 add list="anti-ovh-ovh-sas" address="164.37.209.0/24" comment="Generated blocklist for ovh"
 add list="anti-ovh-ovh-sas" address="164.37.39.0/24" comment="Generated blocklist for ovh"
 add list="anti-ovh-ovh-sas" address="164.40.185.0/24" comment="Generated blocklist for ovh"
@@ -757,7 +759,9 @@ add list="anti-ovh-ovh-sas" address="91.213.192.0/24" comment="Generated blockli
 add list="anti-ovh-ovh-sas" address="91.224.117.0/24" comment="Generated blocklist for ovh"
 add list="anti-ovh-ovh-sas" address="91.246.38.0/24" comment="Generated blocklist for ovh"
 add list="anti-ovh-ovh-sas" address="92.113.13.0/24" comment="Generated blocklist for ovh"
+add list="anti-ovh-ovh-sas" address="92.113.45.0/24" comment="Generated blocklist for ovh"
 add list="anti-ovh-ovh-sas" address="92.222.0.0/16" comment="Generated blocklist for ovh"
+add list="anti-ovh-ovh-sas" address="92.242.166.0/24" comment="Generated blocklist for ovh"
 add list="anti-ovh-ovh-sas" address="92.246.224.0/19" comment="Generated blocklist for ovh"
 add list="anti-ovh-ovh-sas" address="92.62.117.0/24" comment="Generated blocklist for ovh"
 add list="anti-ovh-ovh-sas" address="92.62.241.0/24" comment="Generated blocklist for ovh"

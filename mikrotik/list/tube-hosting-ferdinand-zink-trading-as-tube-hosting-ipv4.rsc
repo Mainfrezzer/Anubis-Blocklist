@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Tube-Hosting
-# Entries: 40
+# Entries: 41
 #
 /ip firewall address-list
 add list="anti-tube-hosting-ferdinand-zink-trading-as-tube-hosting" address="104.164.222.0/24" comment="Generated blocklist for Tube-Hosting"
@@ -33,6 +33,7 @@ add list="anti-tube-hosting-ferdinand-zink-trading-as-tube-hosting" address="5.2
 add list="anti-tube-hosting-ferdinand-zink-trading-as-tube-hosting" address="5.83.153.0/24" comment="Generated blocklist for Tube-Hosting"
 add list="anti-tube-hosting-ferdinand-zink-trading-as-tube-hosting" address="77.90.24.0/24" comment="Generated blocklist for Tube-Hosting"
 add list="anti-tube-hosting-ferdinand-zink-trading-as-tube-hosting" address="77.90.48.0/24" comment="Generated blocklist for Tube-Hosting"
+add list="anti-tube-hosting-ferdinand-zink-trading-as-tube-hosting" address="80.224.178.0/24" comment="Generated blocklist for Tube-Hosting"
 add list="anti-tube-hosting-ferdinand-zink-trading-as-tube-hosting" address="80.224.218.0/24" comment="Generated blocklist for Tube-Hosting"
 add list="anti-tube-hosting-ferdinand-zink-trading-as-tube-hosting" address="80.224.219.0/24" comment="Generated blocklist for Tube-Hosting"
 add list="anti-tube-hosting-ferdinand-zink-trading-as-tube-hosting" address="80.75.212.0/24" comment="Generated blocklist for Tube-Hosting"

@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Cogent
-# Entries: 4140
+# Entries: 4143
 #
 /ip firewall address-list
 add list="anti-cogent-174-cogent-communications-llc" address="100.43.22.0/23" comment="Generated blocklist for Cogent"
@@ -224,7 +224,6 @@ add list="anti-cogent-174-cogent-communications-llc" address="149.13.30.0/24" co
 add list="anti-cogent-174-cogent-communications-llc" address="149.13.32.0/24" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="149.13.37.0/24" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="149.13.67.0/24" comment="Generated blocklist for Cogent"
-add list="anti-cogent-174-cogent-communications-llc" address="149.13.73.0/24" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="149.13.8.0/21" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="149.13.95.0/24" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="149.13.97.0/24" comment="Generated blocklist for Cogent"
@@ -484,6 +483,7 @@ add list="anti-cogent-174-cogent-communications-llc" address="154.18.160.0/24" c
 add list="anti-cogent-174-cogent-communications-llc" address="154.18.171.0/24" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="154.18.178.0/24" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="154.18.179.0/24" comment="Generated blocklist for Cogent"
+add list="anti-cogent-174-cogent-communications-llc" address="154.18.182.0/23" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="154.18.198.0/24" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="154.18.209.0/24" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="154.18.226.0/24" comment="Generated blocklist for Cogent"
@@ -1115,6 +1115,7 @@ add list="anti-cogent-174-cogent-communications-llc" address="195.238.96.0/24" c
 add list="anti-cogent-174-cogent-communications-llc" address="195.78.54.0/24" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="198.1.196.0/24" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="198.100.16.0/24" comment="Generated blocklist for Cogent"
+add list="anti-cogent-174-cogent-communications-llc" address="198.101.20.0/22" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="198.145.121.0/24" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="198.147.245.0/24" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="198.153.70.0/24" comment="Generated blocklist for Cogent"
@@ -1387,6 +1388,7 @@ add list="anti-cogent-174-cogent-communications-llc" address="206.3.139.0/24" co
 add list="anti-cogent-174-cogent-communications-llc" address="206.3.32.0/19" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="206.3.64.0/18" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="206.4.0.0/14" comment="Generated blocklist for Cogent"
+add list="anti-cogent-174-cogent-communications-llc" address="206.41.96.0/22" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="206.42.0.0/16" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="206.42.108.0/24" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="206.61.0.0/16" comment="Generated blocklist for Cogent"
@@ -1942,6 +1944,7 @@ add list="anti-cogent-174-cogent-communications-llc" address="38.123.2.0/24" com
 add list="anti-cogent-174-cogent-communications-llc" address="38.123.205.0/24" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="38.123.206.0/24" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="38.123.207.0/24" comment="Generated blocklist for Cogent"
+add list="anti-cogent-174-cogent-communications-llc" address="38.123.221.0/24" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="38.123.222.0/24" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="38.123.227.0/24" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="38.123.23.0/24" comment="Generated blocklist for Cogent"

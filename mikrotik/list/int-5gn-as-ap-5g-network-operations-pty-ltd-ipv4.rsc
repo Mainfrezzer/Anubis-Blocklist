@@ -1,13 +1,12 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Intergrid AU
-# Entries: 35
+# Entries: 34
 #
 /ip firewall address-list
 add list="anti-int-5gn-as-ap-5g-network-operations-pty-ltd" address="103.108.92.0/24" comment="Generated blocklist for Intergrid AU"
 add list="anti-int-5gn-as-ap-5g-network-operations-pty-ltd" address="103.108.93.0/24" comment="Generated blocklist for Intergrid AU"
 add list="anti-int-5gn-as-ap-5g-network-operations-pty-ltd" address="103.108.94.0/24" comment="Generated blocklist for Intergrid AU"
 add list="anti-int-5gn-as-ap-5g-network-operations-pty-ltd" address="103.108.95.0/24" comment="Generated blocklist for Intergrid AU"
-add list="anti-int-5gn-as-ap-5g-network-operations-pty-ltd" address="103.137.119.0/24" comment="Generated blocklist for Intergrid AU"
 add list="anti-int-5gn-as-ap-5g-network-operations-pty-ltd" address="103.137.56.0/24" comment="Generated blocklist for Intergrid AU"
 add list="anti-int-5gn-as-ap-5g-network-operations-pty-ltd" address="103.140.134.0/24" comment="Generated blocklist for Intergrid AU"
 add list="anti-int-5gn-as-ap-5g-network-operations-pty-ltd" address="103.192.173.0/24" comment="Generated blocklist for Intergrid AU"

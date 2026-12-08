@@ -1,8 +1,9 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for owl.net
-# Entries: 32
+# Entries: 37
 #
 /ip firewall address-list
+add list="anti-owl-as-ap-owl-limited" address="103.125.232.0/24" comment="Generated blocklist for owl.net"
 add list="anti-owl-as-ap-owl-limited" address="103.136.147.0/24" comment="Generated blocklist for owl.net"
 add list="anti-owl-as-ap-owl-limited" address="147.78.240.0/24" comment="Generated blocklist for owl.net"
 add list="anti-owl-as-ap-owl-limited" address="147.78.241.0/24" comment="Generated blocklist for owl.net"
@@ -10,6 +11,7 @@ add list="anti-owl-as-ap-owl-limited" address="176.113.68.0/24" comment="Generat
 add list="anti-owl-as-ap-owl-limited" address="176.113.69.0/24" comment="Generated blocklist for owl.net"
 add list="anti-owl-as-ap-owl-limited" address="176.119.150.0/24" comment="Generated blocklist for owl.net"
 add list="anti-owl-as-ap-owl-limited" address="185.184.222.0/24" comment="Generated blocklist for owl.net"
+add list="anti-owl-as-ap-owl-limited" address="185.207.153.0/24" comment="Generated blocklist for owl.net"
 add list="anti-owl-as-ap-owl-limited" address="185.248.85.0/24" comment="Generated blocklist for owl.net"
 add list="anti-owl-as-ap-owl-limited" address="185.254.75.0/24" comment="Generated blocklist for owl.net"
 add list="anti-owl-as-ap-owl-limited" address="194.114.136.0/24" comment="Generated blocklist for owl.net"
@@ -25,6 +27,7 @@ add list="anti-owl-as-ap-owl-limited" address="45.130.21.0/24" comment="Generate
 add list="anti-owl-as-ap-owl-limited" address="45.130.22.0/24" comment="Generated blocklist for owl.net"
 add list="anti-owl-as-ap-owl-limited" address="45.130.23.0/24" comment="Generated blocklist for owl.net"
 add list="anti-owl-as-ap-owl-limited" address="45.131.155.0/24" comment="Generated blocklist for owl.net"
+add list="anti-owl-as-ap-owl-limited" address="45.136.184.0/24" comment="Generated blocklist for owl.net"
 add list="anti-owl-as-ap-owl-limited" address="45.147.50.0/24" comment="Generated blocklist for owl.net"
 add list="anti-owl-as-ap-owl-limited" address="45.147.51.0/24" comment="Generated blocklist for owl.net"
 add list="anti-owl-as-ap-owl-limited" address="45.66.219.0/24" comment="Generated blocklist for owl.net"
@@ -34,4 +37,6 @@ add list="anti-owl-as-ap-owl-limited" address="45.82.78.0/24" comment="Generated
 add list="anti-owl-as-ap-owl-limited" address="45.82.79.0/24" comment="Generated blocklist for owl.net"
 add list="anti-owl-as-ap-owl-limited" address="80.66.197.0/24" comment="Generated blocklist for owl.net"
 add list="anti-owl-as-ap-owl-limited" address="88.214.21.0/24" comment="Generated blocklist for owl.net"
+add list="anti-owl-as-ap-owl-limited" address="92.118.189.0/24" comment="Generated blocklist for owl.net"
+add list="anti-owl-as-ap-owl-limited" address="92.118.191.0/24" comment="Generated blocklist for owl.net"
 add list="anti-owl-as-ap-owl-limited" address="92.60.40.0/24" comment="Generated blocklist for owl.net"

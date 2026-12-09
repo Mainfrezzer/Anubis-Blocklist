@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for M247
-# Entries: 4605
+# Entries: 4612
 #
 /ip firewall address-list
 add list="anti-m247-m247-europe-srl" address="102.128.164.0/24" comment="Generated blocklist for M247"
@@ -350,6 +350,7 @@ add list="anti-m247-m247-europe-srl" address="109.204.51.0/24" comment="Generate
 add list="anti-m247-m247-europe-srl" address="109.204.54.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="109.204.58.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="109.204.96.0/22" comment="Generated blocklist for M247"
+add list="anti-m247-m247-europe-srl" address="109.207.128.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="109.207.140.0/23" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="109.65.22.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="109.66.13.0/24" comment="Generated blocklist for M247"
@@ -497,6 +498,7 @@ add list="anti-m247-m247-europe-srl" address="135.196.24.0/23" comment="Generate
 add list="anti-m247-m247-europe-srl" address="135.196.28.0/23" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="135.196.4.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="135.196.88.0/23" comment="Generated blocklist for M247"
+add list="anti-m247-m247-europe-srl" address="136.0.13.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="136.0.142.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="136.0.145.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="136.0.146.0/24" comment="Generated blocklist for M247"
@@ -515,6 +517,7 @@ add list="anti-m247-m247-europe-srl" address="136.0.235.0/24" comment="Generated
 add list="anti-m247-m247-europe-srl" address="136.0.25.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="136.0.35.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="136.0.90.0/24" comment="Generated blocklist for M247"
+add list="anti-m247-m247-europe-srl" address="136.0.93.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="136.143.248.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="136.143.249.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="136.143.250.0/24" comment="Generated blocklist for M247"
@@ -598,6 +601,8 @@ add list="anti-m247-m247-europe-srl" address="142.111.140.0/24" comment="Generat
 add list="anti-m247-m247-europe-srl" address="142.111.202.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="142.111.207.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="142.111.212.0/24" comment="Generated blocklist for M247"
+add list="anti-m247-m247-europe-srl" address="142.111.217.0/24" comment="Generated blocklist for M247"
+add list="anti-m247-m247-europe-srl" address="142.111.218.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="142.111.250.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="142.111.37.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="142.111.39.0/24" comment="Generated blocklist for M247"
@@ -2214,6 +2219,7 @@ add list="anti-m247-m247-europe-srl" address="194.187.248.0/24" comment="Generat
 add list="anti-m247-m247-europe-srl" address="194.187.249.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="194.187.250.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="194.187.251.0/24" comment="Generated blocklist for M247"
+add list="anti-m247-m247-europe-srl" address="194.213.6.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="194.26.149.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="194.26.234.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="194.29.70.0/24" comment="Generated blocklist for M247"
@@ -2826,6 +2832,7 @@ add list="anti-m247-m247-europe-srl" address="23.27.17.0/24" comment="Generated 
 add list="anti-m247-m247-europe-srl" address="23.27.192.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="23.27.193.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="23.27.214.0/24" comment="Generated blocklist for M247"
+add list="anti-m247-m247-europe-srl" address="23.27.29.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="23.27.54.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="23.27.63.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="23.27.76.0/24" comment="Generated blocklist for M247"
@@ -3496,7 +3503,6 @@ add list="anti-m247-m247-europe-srl" address="5.45.38.0/24" comment="Generated b
 add list="anti-m247-m247-europe-srl" address="5.61.60.0/23" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="5.61.62.0/23" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="50.114.101.0/24" comment="Generated blocklist for M247"
-add list="anti-m247-m247-europe-srl" address="50.114.67.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="50.117.58.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="50.117.84.0/23" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="50.118.134.0/24" comment="Generated blocklist for M247"
@@ -4600,6 +4606,7 @@ add list="anti-m247-m247-europe-srl" address="95.181.238.0/24" comment="Generate
 add list="anti-m247-m247-europe-srl" address="95.181.239.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="95.214.100.0/22" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="95.214.136.0/22" comment="Generated blocklist for M247"
+add list="anti-m247-m247-europe-srl" address="96.126.132.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="96.126.162.0/23" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="96.126.178.0/24" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="96.126.184.0/24" comment="Generated blocklist for M247"

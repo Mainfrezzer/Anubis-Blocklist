@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Hurricane Electric LLC
-# Entries: 251
+# Entries: 255
 #
 /ip firewall address-list
 add list="anti-hurricane-hurricane-electric-llc" address="100.42.24.0/24" comment="Generated blocklist for Hurricane Electric LLC"
@@ -18,6 +18,10 @@ add list="anti-hurricane-hurricane-electric-llc" address="136.0.19.0/24" comment
 add list="anti-hurricane-hurricane-electric-llc" address="136.0.51.0/24" comment="Generated blocklist for Hurricane Electric LLC"
 add list="anti-hurricane-hurricane-electric-llc" address="136.0.56.0/24" comment="Generated blocklist for Hurricane Electric LLC"
 add list="anti-hurricane-hurricane-electric-llc" address="138.36.16.0/22" comment="Generated blocklist for Hurricane Electric LLC"
+add list="anti-hurricane-hurricane-electric-llc" address="140.150.128.0/22" comment="Generated blocklist for Hurricane Electric LLC"
+add list="anti-hurricane-hurricane-electric-llc" address="140.150.136.0/22" comment="Generated blocklist for Hurricane Electric LLC"
+add list="anti-hurricane-hurricane-electric-llc" address="140.150.140.0/22" comment="Generated blocklist for Hurricane Electric LLC"
+add list="anti-hurricane-hurricane-electric-llc" address="140.150.180.0/22" comment="Generated blocklist for Hurricane Electric LLC"
 add list="anti-hurricane-hurricane-electric-llc" address="140.235.200.0/22" comment="Generated blocklist for Hurricane Electric LLC"
 add list="anti-hurricane-hurricane-electric-llc" address="142.202.216.0/22" comment="Generated blocklist for Hurricane Electric LLC"
 add list="anti-hurricane-hurricane-electric-llc" address="142.202.65.0/24" comment="Generated blocklist for Hurricane Electric LLC"

@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Private Layer INC
-# Entries: 109
+# Entries: 108
 #
 /ip firewall address-list
 add list="anti-pli-as-private-layer-inc" address="104.164.74.0/24" comment="Generated blocklist for Private Layer INC"
@@ -102,7 +102,6 @@ add list="anti-pli-as-private-layer-inc" address="81.161.238.0/24" comment="Gene
 add list="anti-pli-as-private-layer-inc" address="81.17.16.0/20" comment="Generated blocklist for Private Layer INC"
 add list="anti-pli-as-private-layer-inc" address="82.22.171.0/24" comment="Generated blocklist for Private Layer INC"
 add list="anti-pli-as-private-layer-inc" address="82.22.22.0/24" comment="Generated blocklist for Private Layer INC"
-add list="anti-pli-as-private-layer-inc" address="82.39.101.0/24" comment="Generated blocklist for Private Layer INC"
 add list="anti-pli-as-private-layer-inc" address="83.143.113.0/24" comment="Generated blocklist for Private Layer INC"
 add list="anti-pli-as-private-layer-inc" address="85.208.136.0/24" comment="Generated blocklist for Private Layer INC"
 add list="anti-pli-as-private-layer-inc" address="85.208.49.0/24" comment="Generated blocklist for Private Layer INC"

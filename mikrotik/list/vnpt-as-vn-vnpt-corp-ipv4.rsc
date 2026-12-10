@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for vnpt.vn
-# Entries: 3419
+# Entries: 3418
 #
 /ip firewall address-list
 add list="anti-vnpt-as-vn-vnpt-corp" address="103.107.180.0/22" comment="Generated blocklist for vnpt.vn"
@@ -484,7 +484,6 @@ add list="anti-vnpt-as-vn-vnpt-corp" address="113.171.232.0/24" comment="Generat
 add list="anti-vnpt-as-vn-vnpt-corp" address="113.171.234.0/24" comment="Generated blocklist for vnpt.vn"
 add list="anti-vnpt-as-vn-vnpt-corp" address="113.171.24.0/24" comment="Generated blocklist for vnpt.vn"
 add list="anti-vnpt-as-vn-vnpt-corp" address="113.171.240.0/20" comment="Generated blocklist for vnpt.vn"
-add list="anti-vnpt-as-vn-vnpt-corp" address="113.171.255.0/24" comment="Generated blocklist for vnpt.vn"
 add list="anti-vnpt-as-vn-vnpt-corp" address="113.171.32.0/20" comment="Generated blocklist for vnpt.vn"
 add list="anti-vnpt-as-vn-vnpt-corp" address="113.171.48.0/20" comment="Generated blocklist for vnpt.vn"
 add list="anti-vnpt-as-vn-vnpt-corp" address="113.171.64.0/20" comment="Generated blocklist for vnpt.vn"

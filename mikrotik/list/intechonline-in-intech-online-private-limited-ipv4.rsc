@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Intech Online Private Limited
-# Entries: 151
+# Entries: 152
 #
 /ip firewall address-list
 add list="anti-intechonline-in-intech-online-private-limited" address="103.111.132.0/24" comment="Generated blocklist for Intech Online Private Limited"
@@ -114,6 +114,7 @@ add list="anti-intechonline-in-intech-online-private-limited" address="157.20.27
 add list="anti-intechonline-in-intech-online-private-limited" address="185.24.149.0/24" comment="Generated blocklist for Intech Online Private Limited"
 add list="anti-intechonline-in-intech-online-private-limited" address="203.134.248.0/24" comment="Generated blocklist for Intech Online Private Limited"
 add list="anti-intechonline-in-intech-online-private-limited" address="203.134.249.0/24" comment="Generated blocklist for Intech Online Private Limited"
+add list="anti-intechonline-in-intech-online-private-limited" address="212.16.93.0/24" comment="Generated blocklist for Intech Online Private Limited"
 add list="anti-intechonline-in-intech-online-private-limited" address="43.241.128.0/24" comment="Generated blocklist for Intech Online Private Limited"
 add list="anti-intechonline-in-intech-online-private-limited" address="43.241.129.0/24" comment="Generated blocklist for Intech Online Private Limited"
 add list="anti-intechonline-in-intech-online-private-limited" address="43.241.130.0/24" comment="Generated blocklist for Intech Online Private Limited"

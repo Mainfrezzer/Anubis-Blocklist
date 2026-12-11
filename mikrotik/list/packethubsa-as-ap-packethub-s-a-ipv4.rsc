@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for PacketHub
-# Entries: 923
+# Entries: 924
 #
 /ip firewall address-list
 add list="anti-packethubsa-as-ap-packethub-s-a" address="103.173.150.0/24" comment="Generated blocklist for PacketHub"
@@ -261,6 +261,7 @@ add list="anti-packethubsa-as-ap-packethub-s-a" address="187.15.99.0/24" comment
 add list="anti-packethubsa-as-ap-packethub-s-a" address="187.40.19.0/24" comment="Generated blocklist for PacketHub"
 add list="anti-packethubsa-as-ap-packethub-s-a" address="187.40.20.0/24" comment="Generated blocklist for PacketHub"
 add list="anti-packethubsa-as-ap-packethub-s-a" address="187.40.21.0/24" comment="Generated blocklist for PacketHub"
+add list="anti-packethubsa-as-ap-packethub-s-a" address="187.40.22.0/24" comment="Generated blocklist for PacketHub"
 add list="anti-packethubsa-as-ap-packethub-s-a" address="187.40.227.0/24" comment="Generated blocklist for PacketHub"
 add list="anti-packethubsa-as-ap-packethub-s-a" address="187.40.230.0/24" comment="Generated blocklist for PacketHub"
 add list="anti-packethubsa-as-ap-packethub-s-a" address="187.40.232.0/24" comment="Generated blocklist for PacketHub"

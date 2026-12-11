@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for xTom
-# Entries: 239
+# Entries: 240
 #
 /ip firewall address-list
 add list="anti-xtom-as-jp-xtom" address="103.125.232.0/24" comment="Generated blocklist for xTom"
@@ -113,6 +113,7 @@ add list="anti-xtom-as-jp-xtom" address="194.36.223.0/24" comment="Generated blo
 add list="anti-xtom-as-jp-xtom" address="194.36.24.0/24" comment="Generated blocklist for xTom"
 add list="anti-xtom-as-jp-xtom" address="194.36.242.0/24" comment="Generated blocklist for xTom"
 add list="anti-xtom-as-jp-xtom" address="194.36.243.0/24" comment="Generated blocklist for xTom"
+add list="anti-xtom-as-jp-xtom" address="194.36.26.0/24" comment="Generated blocklist for xTom"
 add list="anti-xtom-as-jp-xtom" address="194.50.18.0/24" comment="Generated blocklist for xTom"
 add list="anti-xtom-as-jp-xtom" address="195.245.229.0/24" comment="Generated blocklist for xTom"
 add list="anti-xtom-as-jp-xtom" address="201.4.32.0/24" comment="Generated blocklist for xTom"

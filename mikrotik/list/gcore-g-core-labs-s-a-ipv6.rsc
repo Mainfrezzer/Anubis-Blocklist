@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Gcore
-# Entries: 136
+# Entries: 137
 #
 /ipv6 firewall address-list
 add list="anti-gcore-g-core-labs-s-a" address="2a03:90c0:100::/44" comment="Generated blocklist for Gcore"
@@ -105,6 +105,7 @@ add list="anti-gcore-g-core-labs-s-a" address="2a03:90c0:80::/44" comment="Gener
 add list="anti-gcore-g-core-labs-s-a" address="2a03:90c0:820::/44" comment="Generated blocklist for Gcore"
 add list="anti-gcore-g-core-labs-s-a" address="2a03:90c0:8880::/48" comment="Generated blocklist for Gcore"
 add list="anti-gcore-g-core-labs-s-a" address="2a03:90c0:8881::/48" comment="Generated blocklist for Gcore"
+add list="anti-gcore-g-core-labs-s-a" address="2a03:90c0:8882::/48" comment="Generated blocklist for Gcore"
 add list="anti-gcore-g-core-labs-s-a" address="2a03:90c0:8885::/48" comment="Generated blocklist for Gcore"
 add list="anti-gcore-g-core-labs-s-a" address="2a03:90c0:8886::/48" comment="Generated blocklist for Gcore"
 add list="anti-gcore-g-core-labs-s-a" address="2a03:90c0:8888::/48" comment="Generated blocklist for Gcore"

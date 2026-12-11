@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Oracle Cloud
-# Entries: 1004
+# Entries: 1013
 #
 /ipv6 firewall address-list
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2402:2f60:c101::/48" comment="Generated blocklist for Oracle Cloud"
@@ -96,6 +96,7 @@ add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c000:3a00::/40
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c000:3b00::/40" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c000:3c00::/40" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c000:3d00::/40" comment="Generated blocklist for Oracle Cloud"
+add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c000:3e00::/40" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c000:3f00::/40" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c000:400::/40" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c000:4100::/40" comment="Generated blocklist for Oracle Cloud"
@@ -255,6 +256,8 @@ add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c001:7800::/39
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c001:7800::/44" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c001:7a00::/39" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c001:7a00::/44" comment="Generated blocklist for Oracle Cloud"
+add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c001:7c00::/39" comment="Generated blocklist for Oracle Cloud"
+add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c001:7c00::/44" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c001:7e00::/39" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c001:800::/39" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c001:800::/44" comment="Generated blocklist for Oracle Cloud"
@@ -391,6 +394,8 @@ add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c002:3c00::/40
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c002:3c00::/44" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c002:3d00::/40" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c002:3d00::/44" comment="Generated blocklist for Oracle Cloud"
+add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c002:3e00::/40" comment="Generated blocklist for Oracle Cloud"
+add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c002:3e00::/44" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c002:3f00::/44" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c002:400::/40" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c002:400::/44" comment="Generated blocklist for Oracle Cloud"
@@ -578,6 +583,8 @@ add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c002:bc00::/40
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c002:bc00::/44" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c002:bd00::/40" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c002:bd00::/44" comment="Generated blocklist for Oracle Cloud"
+add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c002:be00::/40" comment="Generated blocklist for Oracle Cloud"
+add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c002:be00::/44" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c002:bf00::/44" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c002:c00::/40" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c002:c00::/44" comment="Generated blocklist for Oracle Cloud"
@@ -649,6 +656,7 @@ add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c01a:a000::/36
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c01a:c000::/36" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c01a:e000::/36" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c01b:2000::/36" comment="Generated blocklist for Oracle Cloud"
+add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c01b:4000::/36" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c01b:6000::/36" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c01b::/36" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c01b:a000::/36" comment="Generated blocklist for Oracle Cloud"
@@ -711,6 +719,7 @@ add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c02f:c000::/35
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c030:4000::/35" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c030:8000::/35" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c030::/35" comment="Generated blocklist for Oracle Cloud"
+add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c030:c000::/35" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c031:8000::/35" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2603:c031::/35" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2606:b400:8012::/48" comment="Generated blocklist for Oracle Cloud"

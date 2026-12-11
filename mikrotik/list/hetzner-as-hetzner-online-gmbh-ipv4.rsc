@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Hetzner
-# Entries: 485
+# Entries: 484
 #
 /ip firewall address-list
 add list="anti-hetzner-as-hetzner-online-gmbh" address="116.202.0.0/16" comment="Generated blocklist for Hetzner"
@@ -177,7 +177,6 @@ add list="anti-hetzner-as-hetzner-online-gmbh" address="188.34.128.0/17" comment
 add list="anti-hetzner-as-hetzner-online-gmbh" address="188.40.0.0/16" comment="Generated blocklist for Hetzner"
 add list="anti-hetzner-as-hetzner-online-gmbh" address="193.105.82.0/24" comment="Generated blocklist for Hetzner"
 add list="anti-hetzner-as-hetzner-online-gmbh" address="193.110.6.0/23" comment="Generated blocklist for Hetzner"
-add list="anti-hetzner-as-hetzner-online-gmbh" address="193.163.198.0/24" comment="Generated blocklist for Hetzner"
 add list="anti-hetzner-as-hetzner-online-gmbh" address="194.42.180.0/22" comment="Generated blocklist for Hetzner"
 add list="anti-hetzner-as-hetzner-online-gmbh" address="194.42.184.0/22" comment="Generated blocklist for Hetzner"
 add list="anti-hetzner-as-hetzner-online-gmbh" address="194.62.106.0/24" comment="Generated blocklist for Hetzner"

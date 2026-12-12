@@ -1,9 +1,8 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Global Layer
-# Entries: 148
+# Entries: 142
 #
 /ip firewall address-list
-add list="anti-globallayer-global-layer-b-v" address="104.249.9.0/24" comment="Generated blocklist for Global Layer"
 add list="anti-globallayer-global-layer-b-v" address="107.149.46.0/24" comment="Generated blocklist for Global Layer"
 add list="anti-globallayer-global-layer-b-v" address="109.202.100.0/24" comment="Generated blocklist for Global Layer"
 add list="anti-globallayer-global-layer-b-v" address="109.202.101.0/24" comment="Generated blocklist for Global Layer"
@@ -119,8 +118,6 @@ add list="anti-globallayer-global-layer-b-v" address="217.216.191.0/24" comment=
 add list="anti-globallayer-global-layer-b-v" address="37.123.208.0/24" comment="Generated blocklist for Global Layer"
 add list="anti-globallayer-global-layer-b-v" address="37.123.210.0/24" comment="Generated blocklist for Global Layer"
 add list="anti-globallayer-global-layer-b-v" address="45.133.250.0/24" comment="Generated blocklist for Global Layer"
-add list="anti-globallayer-global-layer-b-v" address="45.134.186.0/24" comment="Generated blocklist for Global Layer"
-add list="anti-globallayer-global-layer-b-v" address="45.141.179.0/24" comment="Generated blocklist for Global Layer"
 add list="anti-globallayer-global-layer-b-v" address="45.146.89.0/24" comment="Generated blocklist for Global Layer"
 add list="anti-globallayer-global-layer-b-v" address="45.151.104.0/24" comment="Generated blocklist for Global Layer"
 add list="anti-globallayer-global-layer-b-v" address="45.152.200.0/24" comment="Generated blocklist for Global Layer"
@@ -134,9 +131,6 @@ add list="anti-globallayer-global-layer-b-v" address="79.176.246.0/24" comment="
 add list="anti-globallayer-global-layer-b-v" address="80.174.203.0/24" comment="Generated blocklist for Global Layer"
 add list="anti-globallayer-global-layer-b-v" address="83.245.13.0/24" comment="Generated blocklist for Global Layer"
 add list="anti-globallayer-global-layer-b-v" address="83.245.66.0/24" comment="Generated blocklist for Global Layer"
-add list="anti-globallayer-global-layer-b-v" address="88.223.212.0/23" comment="Generated blocklist for Global Layer"
-add list="anti-globallayer-global-layer-b-v" address="88.223.212.0/24" comment="Generated blocklist for Global Layer"
-add list="anti-globallayer-global-layer-b-v" address="88.223.213.0/24" comment="Generated blocklist for Global Layer"
 add list="anti-globallayer-global-layer-b-v" address="89.23.77.0/24" comment="Generated blocklist for Global Layer"
 add list="anti-globallayer-global-layer-b-v" address="89.32.175.0/24" comment="Generated blocklist for Global Layer"
 add list="anti-globallayer-global-layer-b-v" address="89.35.11.0/24" comment="Generated blocklist for Global Layer"

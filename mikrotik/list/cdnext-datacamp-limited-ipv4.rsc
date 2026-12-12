@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Datacamp
-# Entries: 4310
+# Entries: 4313
 #
 /ip firewall address-list
 add list="anti-cdnext-datacamp-limited" address="102.129.132.0/24" comment="Generated blocklist for Datacamp"
@@ -1493,6 +1493,7 @@ add list="anti-cdnext-datacamp-limited" address="176.116.35.0/24" comment="Gener
 add list="anti-cdnext-datacamp-limited" address="176.126.192.0/24" comment="Generated blocklist for Datacamp"
 add list="anti-cdnext-datacamp-limited" address="176.126.193.0/24" comment="Generated blocklist for Datacamp"
 add list="anti-cdnext-datacamp-limited" address="176.126.194.0/24" comment="Generated blocklist for Datacamp"
+add list="anti-cdnext-datacamp-limited" address="176.53.168.0/24" comment="Generated blocklist for Datacamp"
 add list="anti-cdnext-datacamp-limited" address="176.57.50.0/24" comment="Generated blocklist for Datacamp"
 add list="anti-cdnext-datacamp-limited" address="176.57.54.0/24" comment="Generated blocklist for Datacamp"
 add list="anti-cdnext-datacamp-limited" address="176.57.55.0/24" comment="Generated blocklist for Datacamp"
@@ -2703,6 +2704,7 @@ add list="anti-cdnext-datacamp-limited" address="212.102.62.0/24" comment="Gener
 add list="anti-cdnext-datacamp-limited" address="212.102.63.0/24" comment="Generated blocklist for Datacamp"
 add list="anti-cdnext-datacamp-limited" address="212.104.214.0/24" comment="Generated blocklist for Datacamp"
 add list="anti-cdnext-datacamp-limited" address="212.104.215.0/24" comment="Generated blocklist for Datacamp"
+add list="anti-cdnext-datacamp-limited" address="212.107.6.0/24" comment="Generated blocklist for Datacamp"
 add list="anti-cdnext-datacamp-limited" address="212.11.27.0/24" comment="Generated blocklist for Datacamp"
 add list="anti-cdnext-datacamp-limited" address="212.11.29.0/24" comment="Generated blocklist for Datacamp"
 add list="anti-cdnext-datacamp-limited" address="212.11.30.0/24" comment="Generated blocklist for Datacamp"
@@ -2772,6 +2774,7 @@ add list="anti-cdnext-datacamp-limited" address="213.21.226.0/24" comment="Gener
 add list="anti-cdnext-datacamp-limited" address="213.21.230.0/24" comment="Generated blocklist for Datacamp"
 add list="anti-cdnext-datacamp-limited" address="213.21.234.0/24" comment="Generated blocklist for Datacamp"
 add list="anti-cdnext-datacamp-limited" address="213.210.41.0/24" comment="Generated blocklist for Datacamp"
+add list="anti-cdnext-datacamp-limited" address="213.254.161.0/24" comment="Generated blocklist for Datacamp"
 add list="anti-cdnext-datacamp-limited" address="213.254.174.0/24" comment="Generated blocklist for Datacamp"
 add list="anti-cdnext-datacamp-limited" address="213.5.129.0/24" comment="Generated blocklist for Datacamp"
 add list="anti-cdnext-datacamp-limited" address="216.107.137.0/24" comment="Generated blocklist for Datacamp"

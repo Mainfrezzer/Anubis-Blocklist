@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Latitude.sh
-# Entries: 1116
+# Entries: 1110
 #
 /ip firewall address-list
 add list="anti-latitude-sh-latitude-sh" address="102.129.192.0/24" comment="Generated blocklist for Latitude.sh"
@@ -297,8 +297,6 @@ add list="anti-latitude-sh-latitude-sh" address="154.16.235.0/24" comment="Gener
 add list="anti-latitude-sh-latitude-sh" address="154.16.251.0/24" comment="Generated blocklist for Latitude.sh"
 add list="anti-latitude-sh-latitude-sh" address="154.16.59.0/24" comment="Generated blocklist for Latitude.sh"
 add list="anti-latitude-sh-latitude-sh" address="154.16.8.0/24" comment="Generated blocklist for Latitude.sh"
-add list="anti-latitude-sh-latitude-sh" address="154.17.151.0/24" comment="Generated blocklist for Latitude.sh"
-add list="anti-latitude-sh-latitude-sh" address="154.17.180.0/24" comment="Generated blocklist for Latitude.sh"
 add list="anti-latitude-sh-latitude-sh" address="154.28.208.0/23" comment="Generated blocklist for Latitude.sh"
 add list="anti-latitude-sh-latitude-sh" address="154.28.210.0/24" comment="Generated blocklist for Latitude.sh"
 add list="anti-latitude-sh-latitude-sh" address="154.28.212.0/22" comment="Generated blocklist for Latitude.sh"
@@ -307,11 +305,8 @@ add list="anti-latitude-sh-latitude-sh" address="154.28.222.0/23" comment="Gener
 add list="anti-latitude-sh-latitude-sh" address="154.28.95.0/24" comment="Generated blocklist for Latitude.sh"
 add list="anti-latitude-sh-latitude-sh" address="154.29.192.0/20" comment="Generated blocklist for Latitude.sh"
 add list="anti-latitude-sh-latitude-sh" address="154.29.208.0/21" comment="Generated blocklist for Latitude.sh"
-add list="anti-latitude-sh-latitude-sh" address="154.29.8.0/24" comment="Generated blocklist for Latitude.sh"
 add list="anti-latitude-sh-latitude-sh" address="154.30.64.0/22" comment="Generated blocklist for Latitude.sh"
 add list="anti-latitude-sh-latitude-sh" address="154.37.120.0/24" comment="Generated blocklist for Latitude.sh"
-add list="anti-latitude-sh-latitude-sh" address="154.37.78.0/24" comment="Generated blocklist for Latitude.sh"
-add list="anti-latitude-sh-latitude-sh" address="154.7.226.0/24" comment="Generated blocklist for Latitude.sh"
 add list="anti-latitude-sh-latitude-sh" address="154.7.240.0/21" comment="Generated blocklist for Latitude.sh"
 add list="anti-latitude-sh-latitude-sh" address="155.117.180.0/22" comment="Generated blocklist for Latitude.sh"
 add list="anti-latitude-sh-latitude-sh" address="155.117.33.0/24" comment="Generated blocklist for Latitude.sh"
@@ -642,7 +637,6 @@ add list="anti-latitude-sh-latitude-sh" address="2.58.31.0/24" comment="Generate
 add list="anti-latitude-sh-latitude-sh" address="202.155.9.0/24" comment="Generated blocklist for Latitude.sh"
 add list="anti-latitude-sh-latitude-sh" address="204.217.168.0/21" comment="Generated blocklist for Latitude.sh"
 add list="anti-latitude-sh-latitude-sh" address="204.217.179.0/24" comment="Generated blocklist for Latitude.sh"
-add list="anti-latitude-sh-latitude-sh" address="204.217.218.0/24" comment="Generated blocklist for Latitude.sh"
 add list="anti-latitude-sh-latitude-sh" address="204.52.100.0/24" comment="Generated blocklist for Latitude.sh"
 add list="anti-latitude-sh-latitude-sh" address="204.52.101.0/24" comment="Generated blocklist for Latitude.sh"
 add list="anti-latitude-sh-latitude-sh" address="204.52.102.0/24" comment="Generated blocklist for Latitude.sh"

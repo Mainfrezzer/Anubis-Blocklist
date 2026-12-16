@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Psychz Networks
-# Entries: 475
+# Entries: 476
 #
 /ip firewall address-list
 add list="anti-as40676-psychz-networks" address="103.126.136.0/24" comment="Generated blocklist for Psychz Networks"
@@ -478,3 +478,4 @@ add list="anti-as40676-psychz-networks" address="93.152.226.0/24" comment="Gener
 add list="anti-as40676-psychz-networks" address="93.152.227.0/24" comment="Generated blocklist for Psychz Networks"
 add list="anti-as40676-psychz-networks" address="93.177.111.0/24" comment="Generated blocklist for Psychz Networks"
 add list="anti-as40676-psychz-networks" address="94.26.89.0/24" comment="Generated blocklist for Psychz Networks"
+add list="anti-as40676-psychz-networks" address="95.134.177.0/24" comment="Generated blocklist for Psychz Networks"

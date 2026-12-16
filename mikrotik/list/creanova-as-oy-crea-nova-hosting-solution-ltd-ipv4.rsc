@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Oy Crea Nova
-# Entries: 78
+# Entries: 79
 #
 /ip firewall address-list
 add list="anti-creanova-as-oy-crea-nova-hosting-solution-ltd" address="103.101.88.0/22" comment="Generated blocklist for Oy Crea Nova"
@@ -41,6 +41,7 @@ add list="anti-creanova-as-oy-crea-nova-hosting-solution-ltd" address="45.66.161
 add list="anti-creanova-as-oy-crea-nova-hosting-solution-ltd" address="45.66.162.0/24" comment="Generated blocklist for Oy Crea Nova"
 add list="anti-creanova-as-oy-crea-nova-hosting-solution-ltd" address="45.66.163.0/24" comment="Generated blocklist for Oy Crea Nova"
 add list="anti-creanova-as-oy-crea-nova-hosting-solution-ltd" address="45.86.66.0/24" comment="Generated blocklist for Oy Crea Nova"
+add list="anti-creanova-as-oy-crea-nova-hosting-solution-ltd" address="48.103.126.0/24" comment="Generated blocklist for Oy Crea Nova"
 add list="anti-creanova-as-oy-crea-nova-hosting-solution-ltd" address="50.114.220.0/22" comment="Generated blocklist for Oy Crea Nova"
 add list="anti-creanova-as-oy-crea-nova-hosting-solution-ltd" address="77.83.247.0/24" comment="Generated blocklist for Oy Crea Nova"
 add list="anti-creanova-as-oy-crea-nova-hosting-solution-ltd" address="77.90.176.0/24" comment="Generated blocklist for Oy Crea Nova"

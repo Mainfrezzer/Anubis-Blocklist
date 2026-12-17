@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for google
-# Entries: 351
+# Entries: 350
 #
 /ipv6 firewall address-list
 add list="anti-google-cloud-platform-google-llc" address="2001:671:fc00::/40" comment="Generated blocklist for google"
@@ -169,7 +169,6 @@ add list="anti-google-cloud-platform-google-llc" address="2602:810:300c::/46" co
 add list="anti-google-cloud-platform-google-llc" address="2602:81d:e000::/48" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="2602:81d:e001::/48" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="2602:f3e4:42::/48" comment="Generated blocklist for google"
-add list="anti-google-cloud-platform-google-llc" address="2602:f3e4:80::/48" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="2602:f4df:100::/40" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="2602:f6fc:100::/41" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="2602:f742:40::/48" comment="Generated blocklist for google"

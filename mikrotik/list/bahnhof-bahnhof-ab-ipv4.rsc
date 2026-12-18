@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Bahnhof AB (never heard of it, lmao)
-# Entries: 125
+# Entries: 126
 #
 /ip firewall address-list
 add list="anti-bahnhof-bahnhof-ab" address="109.169.100.0/23" comment="Generated blocklist for Bahnhof AB (never heard of it, lmao)"
@@ -88,6 +88,7 @@ add list="anti-bahnhof-bahnhof-ab" address="194.68.86.0/24" comment="Generated b
 add list="anti-bahnhof-bahnhof-ab" address="194.71.112.0/24" comment="Generated blocklist for Bahnhof AB (never heard of it, lmao)"
 add list="anti-bahnhof-bahnhof-ab" address="194.71.215.0/24" comment="Generated blocklist for Bahnhof AB (never heard of it, lmao)"
 add list="anti-bahnhof-bahnhof-ab" address="194.71.94.0/24" comment="Generated blocklist for Bahnhof AB (never heard of it, lmao)"
+add list="anti-bahnhof-bahnhof-ab" address="194.71.97.0/24" comment="Generated blocklist for Bahnhof AB (never heard of it, lmao)"
 add list="anti-bahnhof-bahnhof-ab" address="194.71.99.0/24" comment="Generated blocklist for Bahnhof AB (never heard of it, lmao)"
 add list="anti-bahnhof-bahnhof-ab" address="195.178.160.0/19" comment="Generated blocklist for Bahnhof AB (never heard of it, lmao)"
 add list="anti-bahnhof-bahnhof-ab" address="195.210.36.0/23" comment="Generated blocklist for Bahnhof AB (never heard of it, lmao)"

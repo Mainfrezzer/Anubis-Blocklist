@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for M247
-# Entries: 812
+# Entries: 816
 #
 /ipv6 firewall address-list
 add list="anti-m247-m247-europe-srl" address="2001:550:1d05::/48" comment="Generated blocklist for M247"
@@ -171,6 +171,7 @@ add list="anti-m247-m247-europe-srl" address="2607:6980:e710::/44" comment="Gene
 add list="anti-m247-m247-europe-srl" address="2607:6b80:38::/48" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="2607:6b80:51::/48" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="2607:6b80:5b::/48" comment="Generated blocklist for M247"
+add list="anti-m247-m247-europe-srl" address="2607:6b80:69::/48" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="2607:740:11::/48" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="2607:740:183::/48" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="2607:740:1c::/48" comment="Generated blocklist for M247"
@@ -623,7 +624,10 @@ add list="anti-m247-m247-europe-srl" address="2a0d:5600:2f5::/48" comment="Gener
 add list="anti-m247-m247-europe-srl" address="2a0d:5600:2f6::/48" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="2a0d:5600:2f7::/48" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="2a0d:5600:2f8::/48" comment="Generated blocklist for M247"
+add list="anti-m247-m247-europe-srl" address="2a0d:5600:2f9::/48" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="2a0d:5600:2f::/48" comment="Generated blocklist for M247"
+add list="anti-m247-m247-europe-srl" address="2a0d:5600:2fa::/48" comment="Generated blocklist for M247"
+add list="anti-m247-m247-europe-srl" address="2a0d:5600:2fb::/48" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="2a0d:5600:2fc::/48" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="2a0d:5600:2fd::/48" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="2a0d:5600:302::/48" comment="Generated blocklist for M247"

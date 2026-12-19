@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for HostPapa
-# Entries: 3423
+# Entries: 3418
 #
 /ip firewall address-list
 add list="anti-as-colocrossing-hostpapa" address="103.21.208.0/22" comment="Generated blocklist for HostPapa"
@@ -1098,11 +1098,6 @@ add list="anti-as-colocrossing-hostpapa" address="108.174.59.0/24" comment="Gene
 add list="anti-as-colocrossing-hostpapa" address="108.174.60.0/24" comment="Generated blocklist for HostPapa"
 add list="anti-as-colocrossing-hostpapa" address="108.174.61.0/24" comment="Generated blocklist for HostPapa"
 add list="anti-as-colocrossing-hostpapa" address="108.174.62.0/23" comment="Generated blocklist for HostPapa"
-add list="anti-as-colocrossing-hostpapa" address="121.46.80.0/22" comment="Generated blocklist for HostPapa"
-add list="anti-as-colocrossing-hostpapa" address="121.46.80.0/24" comment="Generated blocklist for HostPapa"
-add list="anti-as-colocrossing-hostpapa" address="121.46.81.0/24" comment="Generated blocklist for HostPapa"
-add list="anti-as-colocrossing-hostpapa" address="121.46.82.0/24" comment="Generated blocklist for HostPapa"
-add list="anti-as-colocrossing-hostpapa" address="121.46.83.0/24" comment="Generated blocklist for HostPapa"
 add list="anti-as-colocrossing-hostpapa" address="141.98.46.0/24" comment="Generated blocklist for HostPapa"
 add list="anti-as-colocrossing-hostpapa" address="142.11.197.0/24" comment="Generated blocklist for HostPapa"
 add list="anti-as-colocrossing-hostpapa" address="142.11.207.0/24" comment="Generated blocklist for HostPapa"

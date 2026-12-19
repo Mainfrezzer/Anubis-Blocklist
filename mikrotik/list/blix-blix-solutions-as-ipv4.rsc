@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Blix Solutions AS
-# Entries: 84
+# Entries: 83
 #
 /ip firewall address-list
 add list="anti-blix-blix-solutions-as" address="104.143.252.0/24" comment="Generated blocklist for Blix Solutions AS"
@@ -57,7 +57,6 @@ add list="anti-blix-blix-solutions-as" address="195.64.118.0/24" comment="Genera
 add list="anti-blix-blix-solutions-as" address="213.163.240.0/23" comment="Generated blocklist for Blix Solutions AS"
 add list="anti-blix-blix-solutions-as" address="31.169.48.0/21" comment="Generated blocklist for Blix Solutions AS"
 add list="anti-blix-blix-solutions-as" address="37.202.56.0/21" comment="Generated blocklist for Blix Solutions AS"
-add list="anti-blix-blix-solutions-as" address="45.152.48.0/23" comment="Generated blocklist for Blix Solutions AS"
 add list="anti-blix-blix-solutions-as" address="45.38.92.0/24" comment="Generated blocklist for Blix Solutions AS"
 add list="anti-blix-blix-solutions-as" address="45.38.94.0/24" comment="Generated blocklist for Blix Solutions AS"
 add list="anti-blix-blix-solutions-as" address="45.39.27.0/24" comment="Generated blocklist for Blix Solutions AS"

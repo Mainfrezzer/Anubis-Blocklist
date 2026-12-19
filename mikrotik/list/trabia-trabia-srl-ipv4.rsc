@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Trabia
-# Entries: 14
+# Entries: 13
 #
 /ip firewall address-list
 add list="anti-trabia-trabia-srl" address="178.17.160.0/20" comment="Generated blocklist for Trabia"
@@ -12,7 +12,6 @@ add list="anti-trabia-trabia-srl" address="178.175.148.0/23" comment="Generated 
 add list="anti-trabia-trabia-srl" address="178.175.149.0/24" comment="Generated blocklist for Trabia"
 add list="anti-trabia-trabia-srl" address="178.175.159.0/24" comment="Generated blocklist for Trabia"
 add list="anti-trabia-trabia-srl" address="178.175.168.0/22" comment="Generated blocklist for Trabia"
-add list="anti-trabia-trabia-srl" address="185.177.151.0/24" comment="Generated blocklist for Trabia"
 add list="anti-trabia-trabia-srl" address="188.190.12.0/24" comment="Generated blocklist for Trabia"
 add list="anti-trabia-trabia-srl" address="192.121.87.0/24" comment="Generated blocklist for Trabia"
 add list="anti-trabia-trabia-srl" address="45.153.124.0/24" comment="Generated blocklist for Trabia"

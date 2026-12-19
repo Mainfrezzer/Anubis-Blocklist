@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for ntdatacenter.net
-# Entries: 140
+# Entries: 138
 #
 /ip firewall address-list
 add list="anti-ntpcl-as-ap-national-telecom-public-company-limited" address="103.114.200.0/24" comment="Generated blocklist for ntdatacenter.net"
@@ -117,9 +117,7 @@ add list="anti-ntpcl-as-ap-national-telecom-public-company-limited" address="185
 add list="anti-ntpcl-as-ap-national-telecom-public-company-limited" address="185.78.167.0/24" comment="Generated blocklist for ntdatacenter.net"
 add list="anti-ntpcl-as-ap-national-telecom-public-company-limited" address="202.129.2.0/24" comment="Generated blocklist for ntdatacenter.net"
 add list="anti-ntpcl-as-ap-national-telecom-public-company-limited" address="202.129.50.0/24" comment="Generated blocklist for ntdatacenter.net"
-add list="anti-ntpcl-as-ap-national-telecom-public-company-limited" address="202.139.192.0/24" comment="Generated blocklist for ntdatacenter.net"
 add list="anti-ntpcl-as-ap-national-telecom-public-company-limited" address="202.139.193.0/24" comment="Generated blocklist for ntdatacenter.net"
-add list="anti-ntpcl-as-ap-national-telecom-public-company-limited" address="202.139.194.0/24" comment="Generated blocklist for ntdatacenter.net"
 add list="anti-ntpcl-as-ap-national-telecom-public-company-limited" address="202.139.195.0/24" comment="Generated blocklist for ntdatacenter.net"
 add list="anti-ntpcl-as-ap-national-telecom-public-company-limited" address="202.139.196.0/24" comment="Generated blocklist for ntdatacenter.net"
 add list="anti-ntpcl-as-ap-national-telecom-public-company-limited" address="202.139.223.0/24" comment="Generated blocklist for ntdatacenter.net"

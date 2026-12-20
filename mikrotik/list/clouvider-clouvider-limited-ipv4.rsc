@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Clouvider Limited
-# Entries: 1227
+# Entries: 1226
 #
 /ip firewall address-list
 add list="anti-clouvider-clouvider-limited" address="103.103.98.0/23" comment="Generated blocklist for Clouvider Limited"
@@ -955,7 +955,6 @@ add list="anti-clouvider-clouvider-limited" address="203.188.181.0/24" comment="
 add list="anti-clouvider-clouvider-limited" address="203.24.124.0/24" comment="Generated blocklist for Clouvider Limited"
 add list="anti-clouvider-clouvider-limited" address="209.107.192.0/23" comment="Generated blocklist for Clouvider Limited"
 add list="anti-clouvider-clouvider-limited" address="209.46.102.0/23" comment="Generated blocklist for Clouvider Limited"
-add list="anti-clouvider-clouvider-limited" address="209.87.169.0/24" comment="Generated blocklist for Clouvider Limited"
 add list="anti-clouvider-clouvider-limited" address="212.103.41.0/24" comment="Generated blocklist for Clouvider Limited"
 add list="anti-clouvider-clouvider-limited" address="212.107.25.0/24" comment="Generated blocklist for Clouvider Limited"
 add list="anti-clouvider-clouvider-limited" address="212.23.215.0/24" comment="Generated blocklist for Clouvider Limited"

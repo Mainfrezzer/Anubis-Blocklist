@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for vultr
-# Entries: 466
+# Entries: 468
 #
 /ipv6 firewall address-list
 add list="anti-as-vultr-the-constant-company-llc" address="2001:19f0:1000::/38" comment="Generated blocklist for vultr"
@@ -217,6 +217,7 @@ add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:423::/48" c
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:424::/48" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:425::/48" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:426::/48" comment="Generated blocklist for vultr"
+add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:428::/48" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:42a::/48" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:42b::/48" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:42d::/48" comment="Generated blocklist for vultr"
@@ -241,7 +242,7 @@ add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:44a::/48" c
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:44b::/48" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:44c::/48" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:44d::/48" comment="Generated blocklist for vultr"
-add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:450::/48" comment="Generated blocklist for vultr"
+add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:452::/48" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:453::/48" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:454::/48" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:455::/48" comment="Generated blocklist for vultr"
@@ -299,8 +300,8 @@ add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:499::/48" c
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:49c::/48" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:49d::/48" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:49e::/48" comment="Generated blocklist for vultr"
+add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:49f::/48" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:4a0::/48" comment="Generated blocklist for vultr"
-add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:4a1::/48" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:4a4::/48" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:4a5::/48" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:4a7::/48" comment="Generated blocklist for vultr"
@@ -329,6 +330,7 @@ add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:4c2::/48" c
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:4c3::/48" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:4c4::/48" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:4c5::/48" comment="Generated blocklist for vultr"
+add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:4c7::/48" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:4ca::/48" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:4cb::/48" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:4cc::/48" comment="Generated blocklist for vultr"
@@ -367,6 +369,8 @@ add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:4fb::/48" c
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:4fc::/48" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:4fd::/48" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:4fe::/48" comment="Generated blocklist for vultr"
+add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:501::/48" comment="Generated blocklist for vultr"
+add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:516::/48" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:716::/48" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:717::/48" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a10:ccc1:730::/48" comment="Generated blocklist for vultr"
@@ -427,8 +431,6 @@ add list="anti-as-vultr-the-constant-company-llc" address="2a14:7581:fa1::/48" c
 add list="anti-as-vultr-the-constant-company-llc" address="2a14:7583:8830::/46" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a14:7583:883c::/46" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a14:7583:8868::/46" comment="Generated blocklist for vultr"
-add list="anti-as-vultr-the-constant-company-llc" address="2a14:7583:8878::/46" comment="Generated blocklist for vultr"
-add list="anti-as-vultr-the-constant-company-llc" address="2a14:7583:8894::/46" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a14:7583:88a4::/46" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a14:7583:88c8::/46" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="2a14:7583:88e4::/46" comment="Generated blocklist for vultr"

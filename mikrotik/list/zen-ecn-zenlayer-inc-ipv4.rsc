@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Zenlayer Inc
-# Entries: 1762
+# Entries: 1763
 #
 /ip firewall address-list
 add list="anti-zen-ecn-zenlayer-inc" address="101.33.12.0/24" comment="Generated blocklist for Zenlayer Inc"
@@ -91,7 +91,6 @@ add list="anti-zen-ecn-zenlayer-inc" address="104.218.167.0/24" comment="Generat
 add list="anti-zen-ecn-zenlayer-inc" address="104.234.11.0/24" comment="Generated blocklist for Zenlayer Inc"
 add list="anti-zen-ecn-zenlayer-inc" address="104.234.161.0/24" comment="Generated blocklist for Zenlayer Inc"
 add list="anti-zen-ecn-zenlayer-inc" address="104.234.211.0/24" comment="Generated blocklist for Zenlayer Inc"
-add list="anti-zen-ecn-zenlayer-inc" address="104.234.28.0/24" comment="Generated blocklist for Zenlayer Inc"
 add list="anti-zen-ecn-zenlayer-inc" address="104.234.62.0/24" comment="Generated blocklist for Zenlayer Inc"
 add list="anti-zen-ecn-zenlayer-inc" address="104.234.86.0/24" comment="Generated blocklist for Zenlayer Inc"
 add list="anti-zen-ecn-zenlayer-inc" address="104.250.45.0/24" comment="Generated blocklist for Zenlayer Inc"
@@ -204,7 +203,6 @@ add list="anti-zen-ecn-zenlayer-inc" address="107.155.57.0/24" comment="Generate
 add list="anti-zen-ecn-zenlayer-inc" address="107.155.58.0/24" comment="Generated blocklist for Zenlayer Inc"
 add list="anti-zen-ecn-zenlayer-inc" address="107.155.59.0/24" comment="Generated blocklist for Zenlayer Inc"
 add list="anti-zen-ecn-zenlayer-inc" address="107.155.6.0/24" comment="Generated blocklist for Zenlayer Inc"
-add list="anti-zen-ecn-zenlayer-inc" address="107.155.61.0/24" comment="Generated blocklist for Zenlayer Inc"
 add list="anti-zen-ecn-zenlayer-inc" address="107.155.62.0/24" comment="Generated blocklist for Zenlayer Inc"
 add list="anti-zen-ecn-zenlayer-inc" address="107.155.63.0/24" comment="Generated blocklist for Zenlayer Inc"
 add list="anti-zen-ecn-zenlayer-inc" address="107.155.7.0/24" comment="Generated blocklist for Zenlayer Inc"
@@ -475,6 +473,7 @@ add list="anti-zen-ecn-zenlayer-inc" address="128.1.92.0/22" comment="Generated 
 add list="anti-zen-ecn-zenlayer-inc" address="128.1.95.0/24" comment="Generated blocklist for Zenlayer Inc"
 add list="anti-zen-ecn-zenlayer-inc" address="128.1.96.0/24" comment="Generated blocklist for Zenlayer Inc"
 add list="anti-zen-ecn-zenlayer-inc" address="128.1.97.0/24" comment="Generated blocklist for Zenlayer Inc"
+add list="anti-zen-ecn-zenlayer-inc" address="128.1.98.0/24" comment="Generated blocklist for Zenlayer Inc"
 add list="anti-zen-ecn-zenlayer-inc" address="128.14.0.0/16" comment="Generated blocklist for Zenlayer Inc"
 add list="anti-zen-ecn-zenlayer-inc" address="128.14.0.0/17" comment="Generated blocklist for Zenlayer Inc"
 add list="anti-zen-ecn-zenlayer-inc" address="128.14.1.0/24" comment="Generated blocklist for Zenlayer Inc"
@@ -1132,6 +1131,7 @@ add list="anti-zen-ecn-zenlayer-inc" address="192.254.93.0/24" comment="Generate
 add list="anti-zen-ecn-zenlayer-inc" address="192.254.94.0/24" comment="Generated blocklist for Zenlayer Inc"
 add list="anti-zen-ecn-zenlayer-inc" address="192.254.95.0/24" comment="Generated blocklist for Zenlayer Inc"
 add list="anti-zen-ecn-zenlayer-inc" address="193.118.100.0/24" comment="Generated blocklist for Zenlayer Inc"
+add list="anti-zen-ecn-zenlayer-inc" address="193.118.102.0/24" comment="Generated blocklist for Zenlayer Inc"
 add list="anti-zen-ecn-zenlayer-inc" address="193.118.32.0/19" comment="Generated blocklist for Zenlayer Inc"
 add list="anti-zen-ecn-zenlayer-inc" address="193.118.32.0/24" comment="Generated blocklist for Zenlayer Inc"
 add list="anti-zen-ecn-zenlayer-inc" address="193.118.33.0/24" comment="Generated blocklist for Zenlayer Inc"
@@ -1402,6 +1402,7 @@ add list="anti-zen-ecn-zenlayer-inc" address="45.251.137.0/24" comment="Generate
 add list="anti-zen-ecn-zenlayer-inc" address="45.251.138.0/24" comment="Generated blocklist for Zenlayer Inc"
 add list="anti-zen-ecn-zenlayer-inc" address="45.251.139.0/24" comment="Generated blocklist for Zenlayer Inc"
 add list="anti-zen-ecn-zenlayer-inc" address="45.252.8.0/24" comment="Generated blocklist for Zenlayer Inc"
+add list="anti-zen-ecn-zenlayer-inc" address="45.39.70.0/24" comment="Generated blocklist for Zenlayer Inc"
 add list="anti-zen-ecn-zenlayer-inc" address="45.40.48.0/22" comment="Generated blocklist for Zenlayer Inc"
 add list="anti-zen-ecn-zenlayer-inc" address="45.40.52.0/22" comment="Generated blocklist for Zenlayer Inc"
 add list="anti-zen-ecn-zenlayer-inc" address="45.40.55.0/24" comment="Generated blocklist for Zenlayer Inc"

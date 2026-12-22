@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for WorldStream
-# Entries: 121
+# Entries: 122
 #
 /ip firewall address-list
 add list="anti-worldstream-worldstream-b-v" address="104.234.138.0/24" comment="Generated blocklist for WorldStream"
@@ -18,6 +18,7 @@ add list="anti-worldstream-worldstream-b-v" address="176.61.129.0/24" comment="G
 add list="anti-worldstream-worldstream-b-v" address="178.132.0.0/21" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="178.218.196.0/22" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="178.95.157.0/24" comment="Generated blocklist for WorldStream"
+add list="anti-worldstream-worldstream-b-v" address="179.253.180.0/24" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="185.100.232.0/22" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="185.105.192.0/22" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="185.11.217.0/24" comment="Generated blocklist for WorldStream"

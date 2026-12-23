@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Oracle Cloud
-# Entries: 1029
+# Entries: 1030
 #
 /ipv6 firewall address-list
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2402:2f60:c101::/48" comment="Generated blocklist for Oracle Cloud"
@@ -1001,6 +1001,7 @@ add list="anti-oracle-bmc-31898-oracle-corporation" address="2606:f4c0:c030::/44
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2606:f4c0:c040::/44" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2606:f4c0:c050::/44" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2606:f4c0:c060::/44" comment="Generated blocklist for Oracle Cloud"
+add list="anti-oracle-bmc-31898-oracle-corporation" address="2606:f4c0:c070::/44" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2606:f4c0:c080::/44" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2606:f4c0:c090::/44" comment="Generated blocklist for Oracle Cloud"
 add list="anti-oracle-bmc-31898-oracle-corporation" address="2606:f4c0:c0a0::/44" comment="Generated blocklist for Oracle Cloud"

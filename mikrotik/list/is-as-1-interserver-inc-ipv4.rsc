@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Interserver
-# Entries: 110
+# Entries: 109
 #
 /ip firewall address-list
 add list="anti-is-as-1-interserver-inc" address="103.197.16.0/22" comment="Generated blocklist for Interserver"
@@ -58,7 +58,6 @@ add list="anti-is-as-1-interserver-inc" address="173.240.148.0/23" comment="Gene
 add list="anti-is-as-1-interserver-inc" address="173.240.152.0/23" comment="Generated blocklist for Interserver"
 add list="anti-is-as-1-interserver-inc" address="173.240.158.0/23" comment="Generated blocklist for Interserver"
 add list="anti-is-as-1-interserver-inc" address="174.138.176.0/20" comment="Generated blocklist for Interserver"
-add list="anti-is-as-1-interserver-inc" address="184.174.80.0/24" comment="Generated blocklist for Interserver"
 add list="anti-is-as-1-interserver-inc" address="191.96.88.0/22" comment="Generated blocklist for Interserver"
 add list="anti-is-as-1-interserver-inc" address="192.195.185.0/24" comment="Generated blocklist for Interserver"
 add list="anti-is-as-1-interserver-inc" address="192.64.80.0/21" comment="Generated blocklist for Interserver"

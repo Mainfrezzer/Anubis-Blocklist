@@ -1,10 +1,12 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for UNMANAGED LTD
-# Entries: 23
+# Entries: 25
 #
 /ip firewall address-list
+add list="anti-unmanaged-dedicated-servers-unmanaged-ltd" address="140.228.28.0/24" comment="Generated blocklist for UNMANAGED LTD"
 add list="anti-unmanaged-dedicated-servers-unmanaged-ltd" address="154.214.205.0/24" comment="Generated blocklist for UNMANAGED LTD"
 add list="anti-unmanaged-dedicated-servers-unmanaged-ltd" address="154.214.213.0/24" comment="Generated blocklist for UNMANAGED LTD"
+add list="anti-unmanaged-dedicated-servers-unmanaged-ltd" address="154.214.214.0/24" comment="Generated blocklist for UNMANAGED LTD"
 add list="anti-unmanaged-dedicated-servers-unmanaged-ltd" address="185.232.64.0/24" comment="Generated blocklist for UNMANAGED LTD"
 add list="anti-unmanaged-dedicated-servers-unmanaged-ltd" address="185.232.66.0/24" comment="Generated blocklist for UNMANAGED LTD"
 add list="anti-unmanaged-dedicated-servers-unmanaged-ltd" address="193.32.162.0/24" comment="Generated blocklist for UNMANAGED LTD"

@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Green Web Samaneh Novin PJSC
-# Entries: 32
+# Entries: 33
 #
 /ip firewall address-list
 add list="anti-gwsn-as-green-web-samaneh-novin-pjsc" address="185.116.160.0/24" comment="Generated blocklist for Green Web Samaneh Novin PJSC"
@@ -14,6 +14,7 @@ add list="anti-gwsn-as-green-web-samaneh-novin-pjsc" address="185.255.88.0/24" c
 add list="anti-gwsn-as-green-web-samaneh-novin-pjsc" address="185.255.89.0/24" comment="Generated blocklist for Green Web Samaneh Novin PJSC"
 add list="anti-gwsn-as-green-web-samaneh-novin-pjsc" address="185.255.90.0/24" comment="Generated blocklist for Green Web Samaneh Novin PJSC"
 add list="anti-gwsn-as-green-web-samaneh-novin-pjsc" address="185.255.91.0/24" comment="Generated blocklist for Green Web Samaneh Novin PJSC"
+add list="anti-gwsn-as-green-web-samaneh-novin-pjsc" address="185.4.28.0/24" comment="Generated blocklist for Green Web Samaneh Novin PJSC"
 add list="anti-gwsn-as-green-web-samaneh-novin-pjsc" address="185.4.29.0/24" comment="Generated blocklist for Green Web Samaneh Novin PJSC"
 add list="anti-gwsn-as-green-web-samaneh-novin-pjsc" address="185.4.30.0/24" comment="Generated blocklist for Green Web Samaneh Novin PJSC"
 add list="anti-gwsn-as-green-web-samaneh-novin-pjsc" address="185.4.31.0/24" comment="Generated blocklist for Green Web Samaneh Novin PJSC"

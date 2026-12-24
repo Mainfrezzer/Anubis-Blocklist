@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Sharktech
-# Entries: 413
+# Entries: 414
 #
 /ip firewall address-list
 add list="anti-sharktech-sharktech" address="104.160.160.0/24" comment="Generated blocklist for Sharktech"
@@ -408,6 +408,7 @@ add list="anti-sharktech-sharktech" address="70.39.90.0/24" comment="Generated b
 add list="anti-sharktech-sharktech" address="70.39.91.0/24" comment="Generated blocklist for Sharktech"
 add list="anti-sharktech-sharktech" address="70.39.92.0/24" comment="Generated blocklist for Sharktech"
 add list="anti-sharktech-sharktech" address="70.39.93.0/24" comment="Generated blocklist for Sharktech"
+add list="anti-sharktech-sharktech" address="70.39.94.0/24" comment="Generated blocklist for Sharktech"
 add list="anti-sharktech-sharktech" address="70.39.95.0/24" comment="Generated blocklist for Sharktech"
 add list="anti-sharktech-sharktech" address="70.39.96.0/24" comment="Generated blocklist for Sharktech"
 add list="anti-sharktech-sharktech" address="70.39.97.0/24" comment="Generated blocklist for Sharktech"

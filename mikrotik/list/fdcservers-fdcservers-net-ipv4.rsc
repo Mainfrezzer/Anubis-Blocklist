@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for FDCservers.net
-# Entries: 872
+# Entries: 868
 #
 /ip firewall address-list
 add list="anti-fdcservers-fdcservers-net" address="103.119.112.0/24" comment="Generated blocklist for FDCservers.net"
@@ -793,10 +793,6 @@ add list="anti-fdcservers-fdcservers-net" address="72.63.86.0/23" comment="Gener
 add list="anti-fdcservers-fdcservers-net" address="72.63.88.0/22" comment="Generated blocklist for FDCservers.net"
 add list="anti-fdcservers-fdcservers-net" address="72.63.98.0/23" comment="Generated blocklist for FDCservers.net"
 add list="anti-fdcservers-fdcservers-net" address="74.1.142.0/24" comment="Generated blocklist for FDCservers.net"
-add list="anti-fdcservers-fdcservers-net" address="79.180.24.0/22" comment="Generated blocklist for FDCservers.net"
-add list="anti-fdcservers-fdcservers-net" address="79.180.40.0/22" comment="Generated blocklist for FDCservers.net"
-add list="anti-fdcservers-fdcservers-net" address="79.180.52.0/22" comment="Generated blocklist for FDCservers.net"
-add list="anti-fdcservers-fdcservers-net" address="79.180.60.0/22" comment="Generated blocklist for FDCservers.net"
 add list="anti-fdcservers-fdcservers-net" address="79.180.80.0/22" comment="Generated blocklist for FDCservers.net"
 add list="anti-fdcservers-fdcservers-net" address="81.188.10.0/24" comment="Generated blocklist for FDCservers.net"
 add list="anti-fdcservers-fdcservers-net" address="81.188.113.0/24" comment="Generated blocklist for FDCservers.net"

@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Interserver
-# Entries: 109
+# Entries: 111
 #
 /ip firewall address-list
 add list="anti-is-as-1-interserver-inc" address="103.197.16.0/22" comment="Generated blocklist for Interserver"
@@ -18,6 +18,7 @@ add list="anti-is-as-1-interserver-inc" address="130.250.190.0/24" comment="Gene
 add list="anti-is-as-1-interserver-inc" address="131.143.136.0/22" comment="Generated blocklist for Interserver"
 add list="anti-is-as-1-interserver-inc" address="135.126.192.0/18" comment="Generated blocklist for Interserver"
 add list="anti-is-as-1-interserver-inc" address="136.0.213.0/24" comment="Generated blocklist for Interserver"
+add list="anti-is-as-1-interserver-inc" address="140.150.180.0/24" comment="Generated blocklist for Interserver"
 add list="anti-is-as-1-interserver-inc" address="142.252.116.0/24" comment="Generated blocklist for Interserver"
 add list="anti-is-as-1-interserver-inc" address="142.252.45.0/24" comment="Generated blocklist for Interserver"
 add list="anti-is-as-1-interserver-inc" address="142.252.49.0/24" comment="Generated blocklist for Interserver"
@@ -86,6 +87,7 @@ add list="anti-is-as-1-interserver-inc" address="5.231.41.0/24" comment="Generat
 add list="anti-is-as-1-interserver-inc" address="50.114.179.0/24" comment="Generated blocklist for Interserver"
 add list="anti-is-as-1-interserver-inc" address="50.20.202.0/23" comment="Generated blocklist for Interserver"
 add list="anti-is-as-1-interserver-inc" address="50.20.206.0/23" comment="Generated blocklist for Interserver"
+add list="anti-is-as-1-interserver-inc" address="62.105.192.0/24" comment="Generated blocklist for Interserver"
 add list="anti-is-as-1-interserver-inc" address="63.135.164.0/24" comment="Generated blocklist for Interserver"
 add list="anti-is-as-1-interserver-inc" address="64.20.32.0/19" comment="Generated blocklist for Interserver"
 add list="anti-is-as-1-interserver-inc" address="64.49.9.0/24" comment="Generated blocklist for Interserver"

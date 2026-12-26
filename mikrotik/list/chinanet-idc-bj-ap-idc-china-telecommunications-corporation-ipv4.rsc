@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for China Telecom Beijing IDC Network
-# Entries: 815
+# Entries: 804
 #
 /ip firewall address-list
 add list="anti-chinanet-idc-bj-ap-idc-china-telecommunications-corporation" address="1.203.115.0/24" comment="Generated blocklist for China Telecom Beijing IDC Network"
@@ -487,13 +487,6 @@ add list="anti-chinanet-idc-bj-ap-idc-china-telecommunications-corporation" addr
 add list="anti-chinanet-idc-bj-ap-idc-china-telecommunications-corporation" address="180.150.180.0/22" comment="Generated blocklist for China Telecom Beijing IDC Network"
 add list="anti-chinanet-idc-bj-ap-idc-china-telecommunications-corporation" address="180.150.184.0/22" comment="Generated blocklist for China Telecom Beijing IDC Network"
 add list="anti-chinanet-idc-bj-ap-idc-china-telecommunications-corporation" address="180.150.188.0/22" comment="Generated blocklist for China Telecom Beijing IDC Network"
-add list="anti-chinanet-idc-bj-ap-idc-china-telecommunications-corporation" address="180.186.38.0/24" comment="Generated blocklist for China Telecom Beijing IDC Network"
-add list="anti-chinanet-idc-bj-ap-idc-china-telecommunications-corporation" address="180.186.39.0/24" comment="Generated blocklist for China Telecom Beijing IDC Network"
-add list="anti-chinanet-idc-bj-ap-idc-china-telecommunications-corporation" address="180.186.40.0/24" comment="Generated blocklist for China Telecom Beijing IDC Network"
-add list="anti-chinanet-idc-bj-ap-idc-china-telecommunications-corporation" address="180.186.41.0/24" comment="Generated blocklist for China Telecom Beijing IDC Network"
-add list="anti-chinanet-idc-bj-ap-idc-china-telecommunications-corporation" address="180.186.42.0/24" comment="Generated blocklist for China Telecom Beijing IDC Network"
-add list="anti-chinanet-idc-bj-ap-idc-china-telecommunications-corporation" address="180.186.43.0/24" comment="Generated blocklist for China Telecom Beijing IDC Network"
-add list="anti-chinanet-idc-bj-ap-idc-china-telecommunications-corporation" address="180.186.44.0/24" comment="Generated blocklist for China Telecom Beijing IDC Network"
 add list="anti-chinanet-idc-bj-ap-idc-china-telecommunications-corporation" address="182.174.0.0/15" comment="Generated blocklist for China Telecom Beijing IDC Network"
 add list="anti-chinanet-idc-bj-ap-idc-china-telecommunications-corporation" address="183.78.180.0/24" comment="Generated blocklist for China Telecom Beijing IDC Network"
 add list="anti-chinanet-idc-bj-ap-idc-china-telecommunications-corporation" address="183.78.181.0/24" comment="Generated blocklist for China Telecom Beijing IDC Network"
@@ -748,10 +741,6 @@ add list="anti-chinanet-idc-bj-ap-idc-china-telecommunications-corporation" addr
 add list="anti-chinanet-idc-bj-ap-idc-china-telecommunications-corporation" address="43.231.161.0/24" comment="Generated blocklist for China Telecom Beijing IDC Network"
 add list="anti-chinanet-idc-bj-ap-idc-china-telecommunications-corporation" address="43.231.162.0/24" comment="Generated blocklist for China Telecom Beijing IDC Network"
 add list="anti-chinanet-idc-bj-ap-idc-china-telecommunications-corporation" address="43.231.163.0/24" comment="Generated blocklist for China Telecom Beijing IDC Network"
-add list="anti-chinanet-idc-bj-ap-idc-china-telecommunications-corporation" address="43.231.167.0/24" comment="Generated blocklist for China Telecom Beijing IDC Network"
-add list="anti-chinanet-idc-bj-ap-idc-china-telecommunications-corporation" address="43.231.168.0/24" comment="Generated blocklist for China Telecom Beijing IDC Network"
-add list="anti-chinanet-idc-bj-ap-idc-china-telecommunications-corporation" address="43.231.169.0/24" comment="Generated blocklist for China Telecom Beijing IDC Network"
-add list="anti-chinanet-idc-bj-ap-idc-china-telecommunications-corporation" address="43.231.170.0/24" comment="Generated blocklist for China Telecom Beijing IDC Network"
 add list="anti-chinanet-idc-bj-ap-idc-china-telecommunications-corporation" address="43.243.232.0/22" comment="Generated blocklist for China Telecom Beijing IDC Network"
 add list="anti-chinanet-idc-bj-ap-idc-china-telecommunications-corporation" address="43.247.176.0/22" comment="Generated blocklist for China Telecom Beijing IDC Network"
 add list="anti-chinanet-idc-bj-ap-idc-china-telecommunications-corporation" address="43.247.180.0/22" comment="Generated blocklist for China Telecom Beijing IDC Network"

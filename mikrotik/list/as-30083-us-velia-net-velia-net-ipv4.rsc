@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for velia.net
-# Entries: 118
+# Entries: 119
 #
 /ip firewall address-list
 add list="anti-as-30083-us-velia-net-velia-net" address="148.72.128.0/24" comment="Generated blocklist for velia.net"
@@ -121,3 +121,4 @@ add list="anti-as-30083-us-velia-net-velia-net" address="50.30.37.0/24" comment=
 add list="anti-as-30083-us-velia-net-velia-net" address="69.64.32.0/19" comment="Generated blocklist for velia.net"
 add list="anti-as-30083-us-velia-net-velia-net" address="69.64.41.0/24" comment="Generated blocklist for velia.net"
 add list="anti-as-30083-us-velia-net-velia-net" address="69.64.57.0/24" comment="Generated blocklist for velia.net"
+add list="anti-as-30083-us-velia-net-velia-net" address="69.64.60.0/24" comment="Generated blocklist for velia.net"

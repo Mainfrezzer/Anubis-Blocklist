@@ -1,10 +1,9 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Ufinet Brasil Wixnet
-# Entries: 11
+# Entries: 10
 #
 /ipv6 firewall address-list
 add list="anti-as53013-ufinet-brasil-s-a" address="2804:574:100::/45" comment="Generated blocklist for Ufinet Brasil Wixnet"
-add list="anti-as53013-ufinet-brasil-s-a" address="2804:574:2000::/35" comment="Generated blocklist for Ufinet Brasil Wixnet"
 add list="anti-as53013-ufinet-brasil-s-a" address="2804:574:3::/48" comment="Generated blocklist for Ufinet Brasil Wixnet"
 add list="anti-as53013-ufinet-brasil-s-a" address="2804:574:6::/48" comment="Generated blocklist for Ufinet Brasil Wixnet"
 add list="anti-as53013-ufinet-brasil-s-a" address="2804:574:8000::/33" comment="Generated blocklist for Ufinet Brasil Wixnet"

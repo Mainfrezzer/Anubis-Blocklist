@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for google
-# Entries: 3577
+# Entries: 3574
 #
 /ip firewall address-list
 add list="anti-google-cloud-platform-google-llc" address="1.179.112.0/20" comment="Generated blocklist for google"
@@ -809,6 +809,7 @@ add list="anti-google-cloud-platform-google-llc" address="195.10.199.0/24" comme
 add list="anti-google-cloud-platform-google-llc" address="195.149.126.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="195.210.50.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="195.234.145.0/24" comment="Generated blocklist for google"
+add list="anti-google-cloud-platform-google-llc" address="195.244.28.0/23" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="195.245.230.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="195.245.231.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="195.245.86.0/23" comment="Generated blocklist for google"
@@ -899,10 +900,6 @@ add list="anti-google-cloud-platform-google-llc" address="204.87.186.0/24" comme
 add list="anti-google-cloud-platform-google-llc" address="205.142.22.0/23" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="205.210.31.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="206.109.199.0/24" comment="Generated blocklist for google"
-add list="anti-google-cloud-platform-google-llc" address="206.109.96.0/24" comment="Generated blocklist for google"
-add list="anti-google-cloud-platform-google-llc" address="206.109.97.0/24" comment="Generated blocklist for google"
-add list="anti-google-cloud-platform-google-llc" address="206.109.98.0/24" comment="Generated blocklist for google"
-add list="anti-google-cloud-platform-google-llc" address="206.109.99.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="206.222.224.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="206.222.225.0/24" comment="Generated blocklist for google"
 add list="anti-google-cloud-platform-google-llc" address="207.154.144.0/22" comment="Generated blocklist for google"

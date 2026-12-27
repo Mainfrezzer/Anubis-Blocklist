@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Cogent
-# Entries: 4185
+# Entries: 4187
 #
 /ip firewall address-list
 add list="anti-cogent-174-cogent-communications-llc" address="100.43.22.0/23" comment="Generated blocklist for Cogent"
@@ -1003,6 +1003,8 @@ add list="anti-cogent-174-cogent-communications-llc" address="16.5.170.0/23" com
 add list="anti-cogent-174-cogent-communications-llc" address="160.202.85.0/24" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="160.238.102.0/23" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="160.81.0.0/16" comment="Generated blocklist for Cogent"
+add list="anti-cogent-174-cogent-communications-llc" address="161.114.108.0/24" comment="Generated blocklist for Cogent"
+add list="anti-cogent-174-cogent-communications-llc" address="161.114.222.0/24" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="161.199.227.0/24" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="161.82.28.0/22" comment="Generated blocklist for Cogent"
 add list="anti-cogent-174-cogent-communications-llc" address="162.210.120.0/21" comment="Generated blocklist for Cogent"

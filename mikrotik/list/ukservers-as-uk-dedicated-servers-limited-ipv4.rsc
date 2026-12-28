@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for ukserver.com
-# Entries: 225
+# Entries: 221
 #
 /ip firewall address-list
 add list="anti-ukservers-as-uk-dedicated-servers-limited" address="109.176.165.0/24" comment="Generated blocklist for ukserver.com"
@@ -47,7 +47,6 @@ add list="anti-ukservers-as-uk-dedicated-servers-limited" address="155.117.227.0
 add list="anti-ukservers-as-uk-dedicated-servers-limited" address="155.117.244.0/24" comment="Generated blocklist for ukserver.com"
 add list="anti-ukservers-as-uk-dedicated-servers-limited" address="155.117.254.0/24" comment="Generated blocklist for ukserver.com"
 add list="anti-ukservers-as-uk-dedicated-servers-limited" address="162.141.11.0/24" comment="Generated blocklist for ukserver.com"
-add list="anti-ukservers-as-uk-dedicated-servers-limited" address="162.141.88.0/24" comment="Generated blocklist for ukserver.com"
 add list="anti-ukservers-as-uk-dedicated-servers-limited" address="163.5.111.0/24" comment="Generated blocklist for ukserver.com"
 add list="anti-ukservers-as-uk-dedicated-servers-limited" address="163.5.142.0/24" comment="Generated blocklist for ukserver.com"
 add list="anti-ukservers-as-uk-dedicated-servers-limited" address="163.5.155.0/24" comment="Generated blocklist for ukserver.com"
@@ -178,7 +177,6 @@ add list="anti-ukservers-as-uk-dedicated-servers-limited" address="82.25.143.0/2
 add list="anti-ukservers-as-uk-dedicated-servers-limited" address="82.25.205.0/24" comment="Generated blocklist for ukserver.com"
 add list="anti-ukservers-as-uk-dedicated-servers-limited" address="82.25.41.0/24" comment="Generated blocklist for ukserver.com"
 add list="anti-ukservers-as-uk-dedicated-servers-limited" address="82.25.59.0/24" comment="Generated blocklist for ukserver.com"
-add list="anti-ukservers-as-uk-dedicated-servers-limited" address="82.26.169.0/24" comment="Generated blocklist for ukserver.com"
 add list="anti-ukservers-as-uk-dedicated-servers-limited" address="82.38.18.0/24" comment="Generated blocklist for ukserver.com"
 add list="anti-ukservers-as-uk-dedicated-servers-limited" address="82.38.29.0/24" comment="Generated blocklist for ukserver.com"
 add list="anti-ukservers-as-uk-dedicated-servers-limited" address="82.38.30.0/24" comment="Generated blocklist for ukserver.com"
@@ -187,7 +185,6 @@ add list="anti-ukservers-as-uk-dedicated-servers-limited" address="82.38.49.0/24
 add list="anti-ukservers-as-uk-dedicated-servers-limited" address="82.38.5.0/24" comment="Generated blocklist for ukserver.com"
 add list="anti-ukservers-as-uk-dedicated-servers-limited" address="82.38.50.0/24" comment="Generated blocklist for ukserver.com"
 add list="anti-ukservers-as-uk-dedicated-servers-limited" address="82.38.51.0/24" comment="Generated blocklist for ukserver.com"
-add list="anti-ukservers-as-uk-dedicated-servers-limited" address="82.38.6.0/24" comment="Generated blocklist for ukserver.com"
 add list="anti-ukservers-as-uk-dedicated-servers-limited" address="82.39.132.0/24" comment="Generated blocklist for ukserver.com"
 add list="anti-ukservers-as-uk-dedicated-servers-limited" address="82.41.118.0/24" comment="Generated blocklist for ukserver.com"
 add list="anti-ukservers-as-uk-dedicated-servers-limited" address="82.41.121.0/24" comment="Generated blocklist for ukserver.com"
@@ -198,7 +195,6 @@ add list="anti-ukservers-as-uk-dedicated-servers-limited" address="82.41.147.0/2
 add list="anti-ukservers-as-uk-dedicated-servers-limited" address="82.41.16.0/24" comment="Generated blocklist for ukserver.com"
 add list="anti-ukservers-as-uk-dedicated-servers-limited" address="82.41.17.0/24" comment="Generated blocklist for ukserver.com"
 add list="anti-ukservers-as-uk-dedicated-servers-limited" address="82.41.18.0/24" comment="Generated blocklist for ukserver.com"
-add list="anti-ukservers-as-uk-dedicated-servers-limited" address="82.41.196.0/24" comment="Generated blocklist for ukserver.com"
 add list="anti-ukservers-as-uk-dedicated-servers-limited" address="82.41.201.0/24" comment="Generated blocklist for ukserver.com"
 add list="anti-ukservers-as-uk-dedicated-servers-limited" address="82.41.203.0/24" comment="Generated blocklist for ukserver.com"
 add list="anti-ukservers-as-uk-dedicated-servers-limited" address="82.41.4.0/24" comment="Generated blocklist for ukserver.com"

@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for nano.lv
-# Entries: 52
+# Entries: 54
 #
 /ip firewall address-list
 add list="anti-nano-as-sia-nano-it" address="141.136.0.0/21" comment="Generated blocklist for nano.lv"
@@ -16,6 +16,8 @@ add list="anti-nano-as-sia-nano-it" address="185.61.151.0/24" comment="Generated
 add list="anti-nano-as-sia-nano-it" address="185.71.128.0/22" comment="Generated blocklist for nano.lv"
 add list="anti-nano-as-sia-nano-it" address="185.72.204.0/22" comment="Generated blocklist for nano.lv"
 add list="anti-nano-as-sia-nano-it" address="185.72.84.0/22" comment="Generated blocklist for nano.lv"
+add list="anti-nano-as-sia-nano-it" address="185.72.86.0/24" comment="Generated blocklist for nano.lv"
+add list="anti-nano-as-sia-nano-it" address="185.72.87.0/24" comment="Generated blocklist for nano.lv"
 add list="anti-nano-as-sia-nano-it" address="185.80.236.0/22" comment="Generated blocklist for nano.lv"
 add list="anti-nano-as-sia-nano-it" address="185.81.128.0/23" comment="Generated blocklist for nano.lv"
 add list="anti-nano-as-sia-nano-it" address="185.81.130.0/23" comment="Generated blocklist for nano.lv"

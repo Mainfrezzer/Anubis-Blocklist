@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for akamai (linode)
-# Entries: 100
+# Entries: 99
 #
 /ipv6 firewall address-list
 add list="anti-akamai-linode-ap-akamai-connected-cloud" address="2400:8901::/32" comment="Generated blocklist for akamai (linode)"
@@ -76,7 +76,6 @@ add list="anti-akamai-linode-ap-akamai-connected-cloud" address="2600:3c12:100::
 add list="anti-akamai-linode-ap-akamai-connected-cloud" address="2600:3c12:300::/40" comment="Generated blocklist for akamai (linode)"
 add list="anti-akamai-linode-ap-akamai-connected-cloud" address="2600:3c12:400::/40" comment="Generated blocklist for akamai (linode)"
 add list="anti-akamai-linode-ap-akamai-connected-cloud" address="2600:3c12:500::/40" comment="Generated blocklist for akamai (linode)"
-add list="anti-akamai-linode-ap-akamai-connected-cloud" address="2600:3c12:600::/40" comment="Generated blocklist for akamai (linode)"
 add list="anti-akamai-linode-ap-akamai-connected-cloud" address="2600:3c12:800::/40" comment="Generated blocklist for akamai (linode)"
 add list="anti-akamai-linode-ap-akamai-connected-cloud" address="2600:3c12:900::/40" comment="Generated blocklist for akamai (linode)"
 add list="anti-akamai-linode-ap-akamai-connected-cloud" address="2600:3c12:a00::/40" comment="Generated blocklist for akamai (linode)"

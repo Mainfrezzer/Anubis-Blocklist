@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for M247
-# Entries: 813
+# Entries: 811
 #
 /ipv6 firewall address-list
 add list="anti-m247-m247-europe-srl" address="2001:550:1d05::/48" comment="Generated blocklist for M247"
@@ -325,7 +325,6 @@ add list="anti-m247-m247-europe-srl" address="2a0a:8f40:4::/48" comment="Generat
 add list="anti-m247-m247-europe-srl" address="2a0a:8f40:6::/48" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="2a0a:8f40:8::/48" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="2a0a:8f40:9::/48" comment="Generated blocklist for M247"
-add list="anti-m247-m247-europe-srl" address="2a0a:8f40:a::/48" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="2a0a:8f40:b::/48" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="2a0a:8f40:c::/48" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="2a0a:b640:1::/48" comment="Generated blocklist for M247"
@@ -764,7 +763,6 @@ add list="anti-m247-m247-europe-srl" address="2a12:b2c0:1::/48" comment="Generat
 add list="anti-m247-m247-europe-srl" address="2a12:b2c0:3::/48" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="2a12:b2c0:4::/48" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="2a12:b2c0:5::/48" comment="Generated blocklist for M247"
-add list="anti-m247-m247-europe-srl" address="2a12:cc40::/29" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="2a12:cdc0::/29" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="2a13:9500:10::/48" comment="Generated blocklist for M247"
 add list="anti-m247-m247-europe-srl" address="2a13:9500:11::/48" comment="Generated blocklist for M247"

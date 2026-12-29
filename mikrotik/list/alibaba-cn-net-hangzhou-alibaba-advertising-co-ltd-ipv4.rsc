@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Hangzhou Alibaba Advertising
-# Entries: 748
+# Entries: 747
 #
 /ip firewall address-list
 add list="anti-alibaba-cn-net-hangzhou-alibaba-advertising-co-ltd" address="101.132.0.0/15" comment="Generated blocklist for Hangzhou Alibaba Advertising"
@@ -494,7 +494,6 @@ add list="anti-alibaba-cn-net-hangzhou-alibaba-advertising-co-ltd" address="59.8
 add list="anti-alibaba-cn-net-hangzhou-alibaba-advertising-co-ltd" address="59.82.0.0/22" comment="Generated blocklist for Hangzhou Alibaba Advertising"
 add list="anti-alibaba-cn-net-hangzhou-alibaba-advertising-co-ltd" address="59.82.100.0/22" comment="Generated blocklist for Hangzhou Alibaba Advertising"
 add list="anti-alibaba-cn-net-hangzhou-alibaba-advertising-co-ltd" address="59.82.100.0/23" comment="Generated blocklist for Hangzhou Alibaba Advertising"
-add list="anti-alibaba-cn-net-hangzhou-alibaba-advertising-co-ltd" address="59.82.101.0/24" comment="Generated blocklist for Hangzhou Alibaba Advertising"
 add list="anti-alibaba-cn-net-hangzhou-alibaba-advertising-co-ltd" address="59.82.102.0/23" comment="Generated blocklist for Hangzhou Alibaba Advertising"
 add list="anti-alibaba-cn-net-hangzhou-alibaba-advertising-co-ltd" address="59.82.104.0/21" comment="Generated blocklist for Hangzhou Alibaba Advertising"
 add list="anti-alibaba-cn-net-hangzhou-alibaba-advertising-co-ltd" address="59.82.104.0/22" comment="Generated blocklist for Hangzhou Alibaba Advertising"

@@ -1,9 +1,10 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Cloudie Limited
-# Entries: 35
+# Entries: 40
 #
 /ip firewall address-list
 add list="anti-cloudie-as-ap-cloudie-limited" address="102.220.88.0/22" comment="Generated blocklist for Cloudie Limited"
+add list="anti-cloudie-as-ap-cloudie-limited" address="103.145.190.0/23" comment="Generated blocklist for Cloudie Limited"
 add list="anti-cloudie-as-ap-cloudie-limited" address="103.151.4.0/23" comment="Generated blocklist for Cloudie Limited"
 add list="anti-cloudie-as-ap-cloudie-limited" address="103.151.5.0/24" comment="Generated blocklist for Cloudie Limited"
 add list="anti-cloudie-as-ap-cloudie-limited" address="103.153.128.0/23" comment="Generated blocklist for Cloudie Limited"
@@ -12,6 +13,7 @@ add list="anti-cloudie-as-ap-cloudie-limited" address="103.153.129.0/24" comment
 add list="anti-cloudie-as-ap-cloudie-limited" address="103.178.56.0/23" comment="Generated blocklist for Cloudie Limited"
 add list="anti-cloudie-as-ap-cloudie-limited" address="103.21.136.0/23" comment="Generated blocklist for Cloudie Limited"
 add list="anti-cloudie-as-ap-cloudie-limited" address="103.21.136.0/24" comment="Generated blocklist for Cloudie Limited"
+add list="anti-cloudie-as-ap-cloudie-limited" address="103.237.92.0/23" comment="Generated blocklist for Cloudie Limited"
 add list="anti-cloudie-as-ap-cloudie-limited" address="112.142.192.0/21" comment="Generated blocklist for Cloudie Limited"
 add list="anti-cloudie-as-ap-cloudie-limited" address="154.89.148.0/23" comment="Generated blocklist for Cloudie Limited"
 add list="anti-cloudie-as-ap-cloudie-limited" address="154.89.148.0/24" comment="Generated blocklist for Cloudie Limited"
@@ -28,6 +30,7 @@ add list="anti-cloudie-as-ap-cloudie-limited" address="185.242.234.0/23" comment
 add list="anti-cloudie-as-ap-cloudie-limited" address="193.42.24.0/22" comment="Generated blocklist for Cloudie Limited"
 add list="anti-cloudie-as-ap-cloudie-limited" address="193.42.24.0/23" comment="Generated blocklist for Cloudie Limited"
 add list="anti-cloudie-as-ap-cloudie-limited" address="193.42.26.0/23" comment="Generated blocklist for Cloudie Limited"
+add list="anti-cloudie-as-ap-cloudie-limited" address="194.32.148.0/23" comment="Generated blocklist for Cloudie Limited"
 add list="anti-cloudie-as-ap-cloudie-limited" address="24.233.22.0/24" comment="Generated blocklist for Cloudie Limited"
 add list="anti-cloudie-as-ap-cloudie-limited" address="45.125.12.0/22" comment="Generated blocklist for Cloudie Limited"
 add list="anti-cloudie-as-ap-cloudie-limited" address="45.125.16.0/22" comment="Generated blocklist for Cloudie Limited"
@@ -38,3 +41,5 @@ add list="anti-cloudie-as-ap-cloudie-limited" address="45.153.128.0/22" comment=
 add list="anti-cloudie-as-ap-cloudie-limited" address="45.153.128.0/23" comment="Generated blocklist for Cloudie Limited"
 add list="anti-cloudie-as-ap-cloudie-limited" address="45.153.130.0/23" comment="Generated blocklist for Cloudie Limited"
 add list="anti-cloudie-as-ap-cloudie-limited" address="45.251.242.0/23" comment="Generated blocklist for Cloudie Limited"
+add list="anti-cloudie-as-ap-cloudie-limited" address="93.177.76.0/24" comment="Generated blocklist for Cloudie Limited"
+add list="anti-cloudie-as-ap-cloudie-limited" address="93.177.77.0/24" comment="Generated blocklist for Cloudie Limited"

@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Gcore
-# Entries: 451
+# Entries: 449
 #
 /ip firewall address-list
 add list="anti-gcore-g-core-labs-s-a" address="103.215.217.0/24" comment="Generated blocklist for Gcore"
@@ -38,7 +38,6 @@ add list="anti-gcore-g-core-labs-s-a" address="146.19.94.0/24" comment="Generate
 add list="anti-gcore-g-core-labs-s-a" address="150.107.125.0/24" comment="Generated blocklist for Gcore"
 add list="anti-gcore-g-core-labs-s-a" address="150.107.126.0/24" comment="Generated blocklist for Gcore"
 add list="anti-gcore-g-core-labs-s-a" address="151.246.170.0/24" comment="Generated blocklist for Gcore"
-add list="anti-gcore-g-core-labs-s-a" address="162.120.2.0/23" comment="Generated blocklist for Gcore"
 add list="anti-gcore-g-core-labs-s-a" address="162.213.60.0/24" comment="Generated blocklist for Gcore"
 add list="anti-gcore-g-core-labs-s-a" address="162.213.61.0/24" comment="Generated blocklist for Gcore"
 add list="anti-gcore-g-core-labs-s-a" address="162.213.63.0/24" comment="Generated blocklist for Gcore"
@@ -121,7 +120,6 @@ add list="anti-gcore-g-core-labs-s-a" address="205.179.220.0/22" comment="Genera
 add list="anti-gcore-g-core-labs-s-a" address="205.179.240.0/22" comment="Generated blocklist for Gcore"
 add list="anti-gcore-g-core-labs-s-a" address="209.102.251.0/24" comment="Generated blocklist for Gcore"
 add list="anti-gcore-g-core-labs-s-a" address="209.102.252.0/23" comment="Generated blocklist for Gcore"
-add list="anti-gcore-g-core-labs-s-a" address="209.102.254.0/23" comment="Generated blocklist for Gcore"
 add list="anti-gcore-g-core-labs-s-a" address="213.156.138.0/24" comment="Generated blocklist for Gcore"
 add list="anti-gcore-g-core-labs-s-a" address="213.156.140.0/24" comment="Generated blocklist for Gcore"
 add list="anti-gcore-g-core-labs-s-a" address="213.156.144.0/24" comment="Generated blocklist for Gcore"

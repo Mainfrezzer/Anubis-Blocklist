@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for GRUPO ZGH SPA
-# Entries: 64
+# Entries: 65
 #
 /ip firewall address-list
 add list="anti-as263702-grupo-zgh-spa" address="109.72.119.0/24" comment="Generated blocklist for GRUPO ZGH SPA"
@@ -45,6 +45,7 @@ add list="anti-as263702-grupo-zgh-spa" address="38.7.205.0/24" comment="Generate
 add list="anti-as263702-grupo-zgh-spa" address="38.7.206.0/24" comment="Generated blocklist for GRUPO ZGH SPA"
 add list="anti-as263702-grupo-zgh-spa" address="38.7.207.0/24" comment="Generated blocklist for GRUPO ZGH SPA"
 add list="anti-as263702-grupo-zgh-spa" address="38.7.216.0/24" comment="Generated blocklist for GRUPO ZGH SPA"
+add list="anti-as263702-grupo-zgh-spa" address="38.7.217.0/24" comment="Generated blocklist for GRUPO ZGH SPA"
 add list="anti-as263702-grupo-zgh-spa" address="38.7.218.0/24" comment="Generated blocklist for GRUPO ZGH SPA"
 add list="anti-as263702-grupo-zgh-spa" address="38.7.219.0/24" comment="Generated blocklist for GRUPO ZGH SPA"
 add list="anti-as263702-grupo-zgh-spa" address="38.7.221.0/24" comment="Generated blocklist for GRUPO ZGH SPA"

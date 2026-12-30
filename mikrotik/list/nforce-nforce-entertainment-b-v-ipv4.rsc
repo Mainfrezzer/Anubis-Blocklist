@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for nforce.com
-# Entries: 91
+# Entries: 90
 #
 /ip firewall address-list
 add list="anti-nforce-nforce-entertainment-b-v" address="107.181.137.0/24" comment="Generated blocklist for nforce.com"
@@ -40,7 +40,6 @@ add list="anti-nforce-nforce-entertainment-b-v" address="185.83.218.0/24" commen
 add list="anti-nforce-nforce-entertainment-b-v" address="185.83.219.0/24" comment="Generated blocklist for nforce.com"
 add list="anti-nforce-nforce-entertainment-b-v" address="188.209.55.0/24" comment="Generated blocklist for nforce.com"
 add list="anti-nforce-nforce-entertainment-b-v" address="188.209.57.0/24" comment="Generated blocklist for nforce.com"
-add list="anti-nforce-nforce-entertainment-b-v" address="193.8.115.0/24" comment="Generated blocklist for nforce.com"
 add list="anti-nforce-nforce-entertainment-b-v" address="194.62.132.0/22" comment="Generated blocklist for nforce.com"
 add list="anti-nforce-nforce-entertainment-b-v" address="205.185.199.0/24" comment="Generated blocklist for nforce.com"
 add list="anti-nforce-nforce-entertainment-b-v" address="212.92.104.0/21" comment="Generated blocklist for nforce.com"

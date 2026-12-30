@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Clouvider Limited
-# Entries: 1230
+# Entries: 1232
 #
 /ip firewall address-list
 add list="anti-clouvider-clouvider-limited" address="103.103.98.0/23" comment="Generated blocklist for Clouvider Limited"
@@ -589,6 +589,7 @@ add list="anti-clouvider-clouvider-limited" address="178.23.185.0/24" comment="G
 add list="anti-clouvider-clouvider-limited" address="178.238.10.0/24" comment="Generated blocklist for Clouvider Limited"
 add list="anti-clouvider-clouvider-limited" address="178.238.11.0/24" comment="Generated blocklist for Clouvider Limited"
 add list="anti-clouvider-clouvider-limited" address="178.238.8.0/23" comment="Generated blocklist for Clouvider Limited"
+add list="anti-clouvider-clouvider-limited" address="178.238.9.0/24" comment="Generated blocklist for Clouvider Limited"
 add list="anti-clouvider-clouvider-limited" address="179.66.196.0/24" comment="Generated blocklist for Clouvider Limited"
 add list="anti-clouvider-clouvider-limited" address="179.66.199.0/24" comment="Generated blocklist for Clouvider Limited"
 add list="anti-clouvider-clouvider-limited" address="179.66.200.0/24" comment="Generated blocklist for Clouvider Limited"
@@ -1105,6 +1106,7 @@ add list="anti-clouvider-clouvider-limited" address="45.89.242.0/24" comment="Ge
 add list="anti-clouvider-clouvider-limited" address="5.1.46.0/24" comment="Generated blocklist for Clouvider Limited"
 add list="anti-clouvider-clouvider-limited" address="5.133.110.0/24" comment="Generated blocklist for Clouvider Limited"
 add list="anti-clouvider-clouvider-limited" address="5.180.208.0/24" comment="Generated blocklist for Clouvider Limited"
+add list="anti-clouvider-clouvider-limited" address="5.180.209.0/24" comment="Generated blocklist for Clouvider Limited"
 add list="anti-clouvider-clouvider-limited" address="5.180.210.0/24" comment="Generated blocklist for Clouvider Limited"
 add list="anti-clouvider-clouvider-limited" address="5.180.211.0/24" comment="Generated blocklist for Clouvider Limited"
 add list="anti-clouvider-clouvider-limited" address="5.253.112.0/23" comment="Generated blocklist for Clouvider Limited"

@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Performive LLC
-# Entries: 217
+# Entries: 214
 #
 /ip firewall address-list
 add list="anti-performive-performive-llc" address="103.208.220.0/23" comment="Generated blocklist for Performive LLC"
@@ -64,9 +64,6 @@ add list="anti-performive-performive-llc" address="107.181.184.0/24" comment="Ge
 add list="anti-performive-performive-llc" address="107.181.185.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="107.181.186.0/23" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="107.181.186.0/24" comment="Generated blocklist for Performive LLC"
-add list="anti-performive-performive-llc" address="137.59.252.0/23" comment="Generated blocklist for Performive LLC"
-add list="anti-performive-performive-llc" address="137.59.254.0/24" comment="Generated blocklist for Performive LLC"
-add list="anti-performive-performive-llc" address="137.59.255.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="142.54.224.0/20" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="142.54.224.0/24" comment="Generated blocklist for Performive LLC"
 add list="anti-performive-performive-llc" address="142.54.233.0/24" comment="Generated blocklist for Performive LLC"

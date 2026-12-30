@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for vultr
-# Entries: 1962
+# Entries: 1960
 #
 /ip firewall address-list
 add list="anti-as-vultr-the-constant-company-llc" address="103.122.125.0/24" comment="Generated blocklist for vultr"
@@ -995,10 +995,6 @@ add list="anti-as-vultr-the-constant-company-llc" address="199.247.16.0/21" comm
 add list="anti-as-vultr-the-constant-company-llc" address="199.247.24.0/21" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="199.247.8.0/21" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="199.7.252.0/22" comment="Generated blocklist for vultr"
-add list="anti-as-vultr-the-constant-company-llc" address="2.216.4.0/24" comment="Generated blocklist for vultr"
-add list="anti-as-vultr-the-constant-company-llc" address="2.216.5.0/24" comment="Generated blocklist for vultr"
-add list="anti-as-vultr-the-constant-company-llc" address="2.216.6.0/24" comment="Generated blocklist for vultr"
-add list="anti-as-vultr-the-constant-company-llc" address="2.216.7.0/24" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="200.102.82.0/23" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="200.102.84.0/22" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="202.155.133.0/24" comment="Generated blocklist for vultr"
@@ -1553,6 +1549,7 @@ add list="anti-as-vultr-the-constant-company-llc" address="64.177.0.0/21" commen
 add list="anti-as-vultr-the-constant-company-llc" address="64.177.112.0/20" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="64.177.16.0/20" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="64.177.208.0/21" comment="Generated blocklist for vultr"
+add list="anti-as-vultr-the-constant-company-llc" address="64.177.216.0/21" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="64.177.224.0/20" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="64.177.240.0/20" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="64.177.32.0/21" comment="Generated blocklist for vultr"
@@ -1914,6 +1911,7 @@ add list="anti-as-vultr-the-constant-company-llc" address="93.180.210.0/24" comm
 add list="anti-as-vultr-the-constant-company-llc" address="93.180.211.0/24" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="94.118.158.0/24" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="94.118.171.0/24" comment="Generated blocklist for vultr"
+add list="anti-as-vultr-the-constant-company-llc" address="94.118.217.0/24" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="94.118.54.0/24" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="94.118.67.0/24" comment="Generated blocklist for vultr"
 add list="anti-as-vultr-the-constant-company-llc" address="94.118.69.0/24" comment="Generated blocklist for vultr"

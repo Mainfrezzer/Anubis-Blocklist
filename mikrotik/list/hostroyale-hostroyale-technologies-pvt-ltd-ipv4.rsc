@@ -1,9 +1,8 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for HostRoyale
-# Entries: 2751
+# Entries: 2748
 #
 /ip firewall address-list
-add list="anti-hostroyale-hostroyale-technologies-pvt-ltd" address="103.102.246.0/23" comment="Generated blocklist for HostRoyale"
 add list="anti-hostroyale-hostroyale-technologies-pvt-ltd" address="103.104.128.0/24" comment="Generated blocklist for HostRoyale"
 add list="anti-hostroyale-hostroyale-technologies-pvt-ltd" address="103.104.129.0/24" comment="Generated blocklist for HostRoyale"
 add list="anti-hostroyale-hostroyale-technologies-pvt-ltd" address="103.104.92.0/22" comment="Generated blocklist for HostRoyale"
@@ -99,7 +98,6 @@ add list="anti-hostroyale-hostroyale-technologies-pvt-ltd" address="103.250.80.0
 add list="anti-hostroyale-hostroyale-technologies-pvt-ltd" address="103.250.81.0/24" comment="Generated blocklist for HostRoyale"
 add list="anti-hostroyale-hostroyale-technologies-pvt-ltd" address="103.250.82.0/24" comment="Generated blocklist for HostRoyale"
 add list="anti-hostroyale-hostroyale-technologies-pvt-ltd" address="103.250.83.0/24" comment="Generated blocklist for HostRoyale"
-add list="anti-hostroyale-hostroyale-technologies-pvt-ltd" address="103.251.26.0/23" comment="Generated blocklist for HostRoyale"
 add list="anti-hostroyale-hostroyale-technologies-pvt-ltd" address="103.252.108.0/24" comment="Generated blocklist for HostRoyale"
 add list="anti-hostroyale-hostroyale-technologies-pvt-ltd" address="103.252.111.0/24" comment="Generated blocklist for HostRoyale"
 add list="anti-hostroyale-hostroyale-technologies-pvt-ltd" address="103.252.184.0/22" comment="Generated blocklist for HostRoyale"
@@ -130,7 +128,6 @@ add list="anti-hostroyale-hostroyale-technologies-pvt-ltd" address="103.77.102.0
 add list="anti-hostroyale-hostroyale-technologies-pvt-ltd" address="103.77.103.0/24" comment="Generated blocklist for HostRoyale"
 add list="anti-hostroyale-hostroyale-technologies-pvt-ltd" address="103.77.255.0/24" comment="Generated blocklist for HostRoyale"
 add list="anti-hostroyale-hostroyale-technologies-pvt-ltd" address="103.80.10.0/23" comment="Generated blocklist for HostRoyale"
-add list="anti-hostroyale-hostroyale-technologies-pvt-ltd" address="103.81.230.0/23" comment="Generated blocklist for HostRoyale"
 add list="anti-hostroyale-hostroyale-technologies-pvt-ltd" address="103.82.151.0/24" comment="Generated blocklist for HostRoyale"
 add list="anti-hostroyale-hostroyale-technologies-pvt-ltd" address="103.82.222.0/24" comment="Generated blocklist for HostRoyale"
 add list="anti-hostroyale-hostroyale-technologies-pvt-ltd" address="103.82.223.0/24" comment="Generated blocklist for HostRoyale"

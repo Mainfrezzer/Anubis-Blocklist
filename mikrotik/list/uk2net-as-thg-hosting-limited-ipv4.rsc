@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for THG HOSTING
-# Entries: 87
+# Entries: 84
 #
 /ip firewall address-list
 add list="anti-uk2net-as-thg-hosting-limited" address="107.182.224.0/24" comment="Generated blocklist for THG HOSTING"
@@ -36,9 +36,7 @@ add list="anti-uk2net-as-thg-hosting-limited" address="174.127.70.0/24" comment=
 add list="anti-uk2net-as-thg-hosting-limited" address="174.127.75.0/24" comment="Generated blocklist for THG HOSTING"
 add list="anti-uk2net-as-thg-hosting-limited" address="174.127.79.0/24" comment="Generated blocklist for THG HOSTING"
 add list="anti-uk2net-as-thg-hosting-limited" address="174.127.84.0/24" comment="Generated blocklist for THG HOSTING"
-add list="anti-uk2net-as-thg-hosting-limited" address="174.127.87.0/24" comment="Generated blocklist for THG HOSTING"
 add list="anti-uk2net-as-thg-hosting-limited" address="176.67.160.0/21" comment="Generated blocklist for THG HOSTING"
-add list="anti-uk2net-as-thg-hosting-limited" address="176.67.169.0/24" comment="Generated blocklist for THG HOSTING"
 add list="anti-uk2net-as-thg-hosting-limited" address="176.67.172.0/22" comment="Generated blocklist for THG HOSTING"
 add list="anti-uk2net-as-thg-hosting-limited" address="185.225.210.0/24" comment="Generated blocklist for THG HOSTING"
 add list="anti-uk2net-as-thg-hosting-limited" address="185.80.222.0/24" comment="Generated blocklist for THG HOSTING"
@@ -87,6 +85,5 @@ add list="anti-uk2net-as-thg-hosting-limited" address="88.202.186.0/23" comment=
 add list="anti-uk2net-as-thg-hosting-limited" address="88.202.188.0/22" comment="Generated blocklist for THG HOSTING"
 add list="anti-uk2net-as-thg-hosting-limited" address="88.202.224.0/21" comment="Generated blocklist for THG HOSTING"
 add list="anti-uk2net-as-thg-hosting-limited" address="91.109.240.0/21" comment="Generated blocklist for THG HOSTING"
-add list="anti-uk2net-as-thg-hosting-limited" address="98.158.178.0/24" comment="Generated blocklist for THG HOSTING"
 add list="anti-uk2net-as-thg-hosting-limited" address="98.158.179.0/24" comment="Generated blocklist for THG HOSTING"
 add list="anti-uk2net-as-thg-hosting-limited" address="98.158.180.0/23" comment="Generated blocklist for THG HOSTING"

@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for WorldStream
-# Entries: 124
+# Entries: 133
 #
 /ip firewall address-list
 add list="anti-worldstream-worldstream-b-v" address="104.234.138.0/24" comment="Generated blocklist for WorldStream"
@@ -24,6 +24,7 @@ add list="anti-worldstream-worldstream-b-v" address="179.253.180.0/24" comment="
 add list="anti-worldstream-worldstream-b-v" address="185.100.232.0/22" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="185.105.192.0/22" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="185.11.217.0/24" comment="Generated blocklist for WorldStream"
+add list="anti-worldstream-worldstream-b-v" address="185.113.224.0/24" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="185.13.158.0/24" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="185.132.132.0/22" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="185.132.176.0/22" comment="Generated blocklist for WorldStream"
@@ -84,6 +85,8 @@ add list="anti-worldstream-worldstream-b-v" address="212.8.250.0/24" comment="Ge
 add list="anti-worldstream-worldstream-b-v" address="212.8.252.0/23" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="213.189.8.0/22" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="213.210.28.0/24" comment="Generated blocklist for WorldStream"
+add list="anti-worldstream-worldstream-b-v" address="213.214.96.0/24" comment="Generated blocklist for WorldStream"
+add list="anti-worldstream-worldstream-b-v" address="213.247.43.0/24" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="217.23.0.0/20" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="222.167.242.0/24" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="31.58.208.0/24" comment="Generated blocklist for WorldStream"
@@ -98,6 +101,7 @@ add list="anti-worldstream-worldstream-b-v" address="45.150.156.0/22" comment="G
 add list="anti-worldstream-worldstream-b-v" address="45.82.64.0/22" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="45.91.211.0/24" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="45.93.23.0/24" comment="Generated blocklist for WorldStream"
+add list="anti-worldstream-worldstream-b-v" address="5.100.228.0/24" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="5.252.152.0/24" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="62.112.8.0/22" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="63.142.245.0/24" comment="Generated blocklist for WorldStream"
@@ -107,7 +111,10 @@ add list="anti-worldstream-worldstream-b-v" address="82.29.108.0/24" comment="Ge
 add list="anti-worldstream-worldstream-b-v" address="82.39.154.0/24" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="82.41.131.0/24" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="83.98.152.0/22" comment="Generated blocklist for WorldStream"
+add list="anti-worldstream-worldstream-b-v" address="83.98.160.0/22" comment="Generated blocklist for WorldStream"
+add list="anti-worldstream-worldstream-b-v" address="83.98.170.0/24" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="83.98.176.0/22" comment="Generated blocklist for WorldStream"
+add list="anti-worldstream-worldstream-b-v" address="83.98.186.0/24" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="85.93.22.0/24" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="87.192.44.0/24" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="87.232.81.0/24" comment="Generated blocklist for WorldStream"
@@ -117,6 +124,8 @@ add list="anti-worldstream-worldstream-b-v" address="87.58.143.0/24" comment="Ge
 add list="anti-worldstream-worldstream-b-v" address="89.126.227.0/24" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="89.213.119.0/24" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="89.248.66.0/24" comment="Generated blocklist for WorldStream"
+add list="anti-worldstream-worldstream-b-v" address="89.30.170.0/24" comment="Generated blocklist for WorldStream"
+add list="anti-worldstream-worldstream-b-v" address="89.30.196.0/24" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="89.38.96.0/22" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="89.39.104.0/22" comment="Generated blocklist for WorldStream"
 add list="anti-worldstream-worldstream-b-v" address="91.124.209.0/24" comment="Generated blocklist for WorldStream"

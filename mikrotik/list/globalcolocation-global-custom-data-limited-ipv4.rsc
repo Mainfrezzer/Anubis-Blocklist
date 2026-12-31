@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Global Custom Data Limited
-# Entries: 29
+# Entries: 30
 #
 /ip firewall address-list
 add list="anti-globalcolocation-global-custom-data-limited" address="158.222.3.0/24" comment="Generated blocklist for Global Custom Data Limited"
@@ -27,6 +27,7 @@ add list="anti-globalcolocation-global-custom-data-limited" address="196.196.229
 add list="anti-globalcolocation-global-custom-data-limited" address="196.196.230.0/24" comment="Generated blocklist for Global Custom Data Limited"
 add list="anti-globalcolocation-global-custom-data-limited" address="196.196.231.0/24" comment="Generated blocklist for Global Custom Data Limited"
 add list="anti-globalcolocation-global-custom-data-limited" address="196.196.234.0/24" comment="Generated blocklist for Global Custom Data Limited"
+add list="anti-globalcolocation-global-custom-data-limited" address="196.196.244.0/24" comment="Generated blocklist for Global Custom Data Limited"
 add list="anti-globalcolocation-global-custom-data-limited" address="196.197.21.0/24" comment="Generated blocklist for Global Custom Data Limited"
 add list="anti-globalcolocation-global-custom-data-limited" address="196.240.126.0/24" comment="Generated blocklist for Global Custom Data Limited"
 add list="anti-globalcolocation-global-custom-data-limited" address="196.247.43.0/24" comment="Generated blocklist for Global Custom Data Limited"

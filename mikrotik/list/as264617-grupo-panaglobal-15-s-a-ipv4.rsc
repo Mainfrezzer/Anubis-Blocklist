@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for GRUPO PANAGLOBAL 15 S.A
-# Entries: 44
+# Entries: 45
 #
 /ip firewall address-list
 add list="anti-as264617-grupo-panaglobal-15-s-a" address="103.196.10.0/23" comment="Generated blocklist for GRUPO PANAGLOBAL 15 S.A"
@@ -34,6 +34,7 @@ add list="anti-as264617-grupo-panaglobal-15-s-a" address="193.36.86.0/24" commen
 add list="anti-as264617-grupo-panaglobal-15-s-a" address="205.188.0.0/22" comment="Generated blocklist for GRUPO PANAGLOBAL 15 S.A"
 add list="anti-as264617-grupo-panaglobal-15-s-a" address="212.42.198.0/24" comment="Generated blocklist for GRUPO PANAGLOBAL 15 S.A"
 add list="anti-as264617-grupo-panaglobal-15-s-a" address="212.42.202.0/24" comment="Generated blocklist for GRUPO PANAGLOBAL 15 S.A"
+add list="anti-as264617-grupo-panaglobal-15-s-a" address="31.59.219.0/24" comment="Generated blocklist for GRUPO PANAGLOBAL 15 S.A"
 add list="anti-as264617-grupo-panaglobal-15-s-a" address="43.245.119.0/24" comment="Generated blocklist for GRUPO PANAGLOBAL 15 S.A"
 add list="anti-as264617-grupo-panaglobal-15-s-a" address="45.113.238.0/24" comment="Generated blocklist for GRUPO PANAGLOBAL 15 S.A"
 add list="anti-as264617-grupo-panaglobal-15-s-a" address="45.134.148.0/23" comment="Generated blocklist for GRUPO PANAGLOBAL 15 S.A"

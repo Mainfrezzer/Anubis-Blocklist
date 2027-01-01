@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Korbank S. A.
-# Entries: 37
+# Entries: 34
 #
 /ip firewall address-list
 add list="anti-korbank-as-korbank-s-a" address="185.203.128.0/22" comment="Generated blocklist for Korbank S. A."
@@ -37,6 +37,3 @@ add list="anti-korbank-as-korbank-s-a" address="83.168.79.0/24" comment="Generat
 add list="anti-korbank-as-korbank-s-a" address="83.168.80.0/21" comment="Generated blocklist for Korbank S. A."
 add list="anti-korbank-as-korbank-s-a" address="83.168.88.0/22" comment="Generated blocklist for Korbank S. A."
 add list="anti-korbank-as-korbank-s-a" address="89.42.173.0/24" comment="Generated blocklist for Korbank S. A."
-add list="anti-korbank-as-korbank-s-a" address="92.112.10.0/24" comment="Generated blocklist for Korbank S. A."
-add list="anti-korbank-as-korbank-s-a" address="92.112.11.0/24" comment="Generated blocklist for Korbank S. A."
-add list="anti-korbank-as-korbank-s-a" address="92.112.70.0/24" comment="Generated blocklist for Korbank S. A."

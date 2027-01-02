@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for amazon
-# Entries: 18680
+# Entries: 18678
 #
 /ip firewall address-list
 add list="anti-amazon-02-amazon-com-inc" address="1.118.3.0/24" comment="Generated blocklist for amazon"
@@ -2327,6 +2327,7 @@ add list="anti-amazon-02-amazon-com-inc" address="130.137.133.0/24" comment="Gen
 add list="anti-amazon-02-amazon-com-inc" address="130.137.136.0/24" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="130.137.14.0/24" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="130.137.140.0/24" comment="Generated blocklist for amazon"
+add list="anti-amazon-02-amazon-com-inc" address="130.137.141.0/24" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="130.137.147.0/24" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="130.137.150.0/24" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="130.137.16.0/24" comment="Generated blocklist for amazon"
@@ -3969,7 +3970,6 @@ add list="anti-amazon-02-amazon-com-inc" address="15.194.0.0/16" comment="Genera
 add list="anti-amazon-02-amazon-com-inc" address="15.196.0.0/16" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="15.197.0.0/16" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="15.197.0.0/24" comment="Generated blocklist for amazon"
-add list="anti-amazon-02-amazon-com-inc" address="15.197.11.0/24" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="15.197.12.0/24" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="15.197.128.0/20" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="15.197.13.0/24" comment="Generated blocklist for amazon"
@@ -14846,7 +14846,6 @@ add list="anti-amazon-02-amazon-com-inc" address="52.223.64.0/24" comment="Gener
 add list="anti-amazon-02-amazon-com-inc" address="52.223.66.0/24" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="52.223.67.0/24" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="52.223.68.0/24" comment="Generated blocklist for amazon"
-add list="anti-amazon-02-amazon-com-inc" address="52.223.69.0/24" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="52.223.70.0/24" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="52.223.73.0/24" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="52.223.78.0/24" comment="Generated blocklist for amazon"
@@ -17884,7 +17883,6 @@ add list="anti-amazon-02-amazon-com-inc" address="83.97.96.0/24" comment="Genera
 add list="anti-amazon-02-amazon-com-inc" address="83.97.97.0/24" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="83.97.98.0/24" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="83.97.99.0/24" comment="Generated blocklist for amazon"
-add list="anti-amazon-02-amazon-com-inc" address="83.98.156.0/24" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="84.254.136.0/24" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="84.48.128.0/17" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="84.75.100.0/23" comment="Generated blocklist for amazon"

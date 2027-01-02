@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for amazon
-# Entries: 7123
+# Entries: 7121
 #
 /ipv6 firewall address-list
 add list="anti-amazon-02-amazon-com-inc" address="2001:43ff:d000::/48" comment="Generated blocklist for amazon"
@@ -6566,9 +6566,7 @@ add list="anti-amazon-02-amazon-com-inc" address="2a05:d039:1080::/44" comment="
 add list="anti-amazon-02-amazon-com-inc" address="2a05:d039:10c0::/44" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="2a05:d039:2000::/40" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="2a05:d039:2000::/46" comment="Generated blocklist for amazon"
-add list="anti-amazon-02-amazon-com-inc" address="2a05:d039:2004::/46" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="2a05:d039:2008::/46" comment="Generated blocklist for amazon"
-add list="anti-amazon-02-amazon-com-inc" address="2a05:d039:2040::/44" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="2a05:d039:2080::/44" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="2a05:d039:20c0::/44" comment="Generated blocklist for amazon"
 add list="anti-amazon-02-amazon-com-inc" address="2a05:d039:4000::/40" comment="Generated blocklist for amazon"

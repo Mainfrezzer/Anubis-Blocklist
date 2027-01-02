@@ -1,6 +1,6 @@
 # Generated automatically. Do not edit manually.
 # Generated blocklist for Black HOST Ltd
-# Entries: 36
+# Entries: 35
 #
 /ip firewall address-list
 add list="anti-blackhost-black-host-ltd" address="109.64.112.0/24" comment="Generated blocklist for Black HOST Ltd"
@@ -16,7 +16,6 @@ add list="anti-blackhost-black-host-ltd" address="134.202.253.0/24" comment="Gen
 add list="anti-blackhost-black-host-ltd" address="168.222.185.0/24" comment="Generated blocklist for Black HOST Ltd"
 add list="anti-blackhost-black-host-ltd" address="168.222.186.0/24" comment="Generated blocklist for Black HOST Ltd"
 add list="anti-blackhost-black-host-ltd" address="168.222.187.0/24" comment="Generated blocklist for Black HOST Ltd"
-add list="anti-blackhost-black-host-ltd" address="173.44.246.0/23" comment="Generated blocklist for Black HOST Ltd"
 add list="anti-blackhost-black-host-ltd" address="189.30.106.0/24" comment="Generated blocklist for Black HOST Ltd"
 add list="anti-blackhost-black-host-ltd" address="194.54.180.0/24" comment="Generated blocklist for Black HOST Ltd"
 add list="anti-blackhost-black-host-ltd" address="194.54.181.0/24" comment="Generated blocklist for Black HOST Ltd"
